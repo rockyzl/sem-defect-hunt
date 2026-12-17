@@ -1,0 +1,284 @@
+{
+  "scope": "Q9 R8\u201329 development. Four narrow cases informed routing and width selection. Two smoothing changes test profile sensitivity only. Indeterminate outcomes are not passes. Only first pre-answer top-down detector pairs per site are used. Fractions describe covered angular interval length, not pass probabilities. No fraction without a bounded interval and a candidate.",
+  "modes": {
+    "hold": 18,
+    "crest_to_tail": 3,
+    "mid_height": 1
+  },
+  "outcomes": {
+    "rise": {
+      "abstained": 18,
+      "ambiguous": 4
+    },
+    "alternate": {
+      "abstained": 18,
+      "ambiguous": 4
+    }
+  },
+  "cases": [
+    {
+      "run": 8,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 9,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 10,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 11,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 12,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 13,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 14,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 15,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 16,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 17,
+      "route": "crest_to_tail",
+      "pairs": 3,
+      "alternate": "ambiguous",
+      "rise": "ambiguous",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 18,
+      "route": "mid_height",
+      "pairs": 3,
+      "alternate": "ambiguous",
+      "rise": "ambiguous",
+      "interval_length_fraction": {
+        "rise": 0.2259,
+        "alternate": 0.8555
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 19,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 20,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 21,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 22,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 23,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 24,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 25,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 26,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 27,
+      "route": "crest_to_tail",
+      "pairs": 3,
+      "alternate": "ambiguous",
+      "rise": "ambiguous",
+      "interval_length_fraction": {
+        "rise": 0.4348,
+        "alternate": 0.7237
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 28,
+      "route": "hold",
+      "pairs": 0,
+      "alternate": "abstained",
+      "rise": "abstained",
+      "interval_length_fraction": {
+        "rise": null,
+        "alternate": null
+      },
+      "same_route_at_both_scales": true
+    },
+    {
+      "run": 29,
+      "route": "crest_to_tail",
+      "pairs": 2,
+      "alternate": "ambiguous",
+      "rise": "ambiguous",
+      "interval_length_fraction": {
+        "rise": 0.0472,
+        "alternate": 0.8937
+      },
+      "same_route_at_both_scales": true
+    }
+  ]
+}

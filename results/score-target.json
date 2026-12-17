@@ -1,0 +1,71 @@
+{
+  "as_of": "2026-12-17T11:33:40-06:00",
+  "url": "https://virtual-sem-hackathon.bracara-photonics.com/v1/leaderboard?competition=sem-defect-hunt",
+  "top_three": [
+    8965.15,
+    8528.85,
+    7891.84
+  ],
+  "minimum_correct_to_beat": 9,
+  "leader_per_task": [
+    {
+      "q": 1,
+      "id": "hunt-particle-find",
+      "score": 996.59,
+      "upper_s": 3.0788
+    },
+    {
+      "q": 2,
+      "id": "hunt-particle-size",
+      "score": 997.01,
+      "upper_s": 2.6995
+    },
+    {
+      "q": 3,
+      "id": "hunt-pad-crack",
+      "score": 995.0,
+      "upper_s": 4.5158
+    },
+    {
+      "q": 4,
+      "id": "hunt-track-crack",
+      "score": 996.29,
+      "upper_s": 3.3497
+    },
+    {
+      "q": 5,
+      "id": "hunt-track-short",
+      "score": 996.08,
+      "upper_s": 3.5395
+    },
+    {
+      "q": 6,
+      "id": "hunt-patch-etched",
+      "score": 996.49,
+      "upper_s": 3.1691
+    },
+    {
+      "q": 7,
+      "id": "hunt-patch-unetched",
+      "score": 997.99,
+      "upper_s": 1.8153
+    },
+    {
+      "q": 8,
+      "id": "hunt-gap-particle",
+      "score": 993.49,
+      "upper_s": 5.8827
+    },
+    {
+      "q": 9,
+      "id": "hunt-cone-angle",
+      "score": 996.21,
+      "upper_s": 3.422
+    }
+  ],
+  "mean_ceiling_s": 3.4969,
+  "perfect_at_3s": 8970.0499,
+  "min_mean_quality_to_tie_at_3s": 0.99945374,
+  "perfect_at_60s": 8419.5629,
+  "limit": "Upper bounds only. Clock excludes server engine wait. A team combines per-task best scores. At 3s assumes same scored time on every task and zero alarms."
+}

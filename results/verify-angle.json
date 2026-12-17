@@ -1,0 +1,21 @@
+{
+  "scope": "Offline Q9 practice F12-17 against logged pre-answer diagnostics. Narrow scale 2.4 nm only. Equality does not measure accuracy.",
+  "first": 30,
+  "last": 37,
+  "runs": 8,
+  "frames": 48,
+  "workers": 4,
+  "exact_matches": {
+    "primary": 8,
+    "metrics": 8,
+    "guard": 8,
+    "vote": 8,
+    "narrow": 8,
+    "guard_copy": 8,
+    "metrics_copy": 8
+  },
+  "all_fields_matched": 8,
+  "all_equal": true,
+  "timing": "One pass per run including metadata and PNG decoding. Excludes imports, scanning, communication and grading.",
+  "median_local_ms": 291.44
+}

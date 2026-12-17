@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>SEM 九题练习记录 · SciencesLoop</title>
+<style>
+:root{--ink:#122f3d;--muted:#496475;--line:#d9e3e5;--teal:#006e5a;--light:#eff4f5;--mist:#f5f8f9;--mint:#59e3c0}
+*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:15px/1.45 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit;min-width:0;max-width:100%;border:1px solid #bdccd1;border-radius:7px;background:white;padding:7px 10px}button,select{cursor:pointer}button:hover{background:#e8f5f1}button:disabled{opacity:.55;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d58025;outline-offset:2px}
+[hidden]{display:none!important}p,h1,h2,ol{margin:0}header{color:white;background:#0d2734}
+main,.mast{width:min(1180px,95%);margin:auto}.mast,.lead,.bar,.filters,.legend,.metrics,.brand,.recent,.rate,.planText{display:flex;align-items:center}
+.mast,.lead,.bar,.planText{justify-content:space-between;gap:14px}.mast{height:54px}.brand{gap:10px;font-size:19px;font-weight:650;letter-spacing:-.4px}
+.mast>span{color:#b9d9db;font-size:13px}h1{font-size:clamp(23px,2vw,29px);letter-spacing:-.7px}h2{font-size:21px}
+.lead{padding:18px 0 14px}.lead p,p,footer,.bar a,.legend,.filters{color:var(--muted);font-size:13px}
+.lead p{margin-top:3px}.metrics{gap:20px}.metrics span{border-left:1px solid #c4d4d8;padding-left:18px;color:var(--muted);font-size:13px}.metrics b{font-size:23px;display:block;line-height:1.15;color:var(--ink)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 3px 7px #10364005}
+table{border-collapse:separate;border-spacing:0;width:100%;text-align:center;line-height:1.24}
+table th,table td{white-space:nowrap;padding:8px 5px;border-bottom:1px solid var(--line)}
+table th:first-child{text-align:left;padding-left:20px}thead th{font-weight:550;font-size:13px;color:var(--muted);background:var(--mist)}
+thead th:first-child{border-top-left-radius:12px}thead th:last-child{border-top-right-radius:12px}
+thead th span{display:block;font-size:11px;color:#567180}thead .plan,.plan{border-left:1px solid var(--line)}
+tbody th{font-weight:600}tbody tr{cursor:pointer}tbody tr:hover,tbody tr.chosen{background:#edf9f6}
+tbody tr.chosen th{box-shadow:inset 3px 0 0 var(--teal)}tbody a{display:flex;gap:10px;align-items:center}
+tbody a:after{content:"›";color:#729d94}tbody small{font:600 13px ui-monospace,monospace;color:#527380}
+.rate{justify-content:center;gap:7px}.rate b{text-align:right;min-width:20px}.rate span{text-align:right;min-width:48px;color:var(--muted);font-size:13px}
+.recent{justify-content:center;gap:4px}i,.badge{font:600 12px/1.25 system-ui,sans-serif;border-radius:5px;display:inline-grid;place-items:center}i{width:22px;height:22px}
+.ok{background:#d9f4eb;color:#00604d}.retry{background:#ffebcc;color:#894007}.miss{background:#ffe1de;color:#992f32}.skip{background:#e4e9ed;color:#4a6371}
+tfoot td,tfoot th{background:#e8f0f2;font-weight:650;padding-block:10px}tfoot .rate span{color:var(--ink)}tfoot td:nth-child(5){color:var(--muted);font-size:13px}
+.legend{flex-wrap:wrap;gap:7px 14px;padding:10px 18px}.legend span{display:inline-flex;align-items:center;gap:5px}.legend p{margin-left:auto}
+.planText{align-items:baseline;padding:12px 2px}.plan small{display:block;font:normal 12px/1.4 system-ui,sans-serif;color:var(--muted)}.comparison{margin:-3px 0 14px;padding:0 2px}.planText p{flex:1}.planText strong{color:var(--teal)}
+#details{margin-top:8px;scroll-margin-top:12px}.bar{margin-bottom:11px}.bar a{font-weight:600;color:var(--teal)}.bar p{margin-top:3px}
+.filters{gap:8px;flex-wrap:wrap;padding:12px;background:var(--mist);border-radius:12px 12px 0 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.filters input{flex:1;min-width:125px}#save{background:var(--teal);border-color:var(--teal);color:white;font-weight:600}#save:hover{background:#025747}
+.filters select,.filters input,.filters button{height:40px;padding-block:2px}
+.filters select{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:normal}
+#match{padding:10px 17px;color:var(--teal);font-weight:600}
+article{display:grid;grid-template-columns:145px minmax(170px,1fr) 108px minmax(326px,1.45fr);align-items:center;gap:10px;border-top:1px solid var(--line);padding:12px 17px;font-size:14px;break-inside:avoid}
+article:hover{background:#fbfdfd}article small{display:block;color:var(--muted);margin-top:4px;font-size:12px}
+.run span{font-weight:550}.badge{padding:5px 9px;justify-self:start;white-space:nowrap}
+ol{list-style:none;padding:0}li{display:grid;grid-template-columns:40px minmax(110px,1fr) 55px 85px;gap:4px;align-items:center;padding:2px 0}
+li span,li time{color:var(--muted);font-size:13px}li time{text-align:right}.failed strong{color:#a33335}.passed strong{color:var(--teal)}.empty{display:block;color:var(--muted)}.verdicts p{margin-top:4px}
+footer{padding:16px 0 25px;display:flex;gap:16px;justify-content:space-between}footer a{white-space:nowrap}
+@media(max-width:920px){
+article{grid-template-columns:125px 1fr auto;gap:7px}.verdicts{grid-column:1/-1;padding-top:5px;border-top:1px dashed var(--line)}
+.metrics{gap:12px}.metrics span{padding-left:12px}.metrics b{font-size:20px}.planText{display:block}.planText p+p{margin-top:5px}
+.legend p{width:100%}.filters input{order:1;flex-basis:100%}
+}
+@media(max-width:840px){
+body{font-size:14px}.mast{height:46px}.brand{font-size:17px}.mast>span{font-size:11px}
+.lead{display:block;padding:12px 2px}.lead p{font-size:12px}.metrics{justify-content:space-between;gap:0;margin-top:10px}
+.metrics span{padding:0 6px 0 10px;font-size:12px}.metrics span:first-child{padding-left:0;border:0}.metrics b{font-size:18px}
+main,.mast{width:96%}table{font-size:13px}table th,table td{padding:6px 2px}table th:first-child{padding-left:8px}
+thead th,thead th span,tfoot td:nth-child(5),.plan small{font-size:11px}thead th span{margin-top:1px}.rate{flex-direction:column;gap:1px}
+.rate span,.rate b{text-align:center;min-width:auto}.rate span{font-size:11px}tbody a{gap:4px}tbody a:after{display:none}
+tbody a span{display:block;white-space:normal;max-width:6em}tbody small{font-size:11px}
+i{width:17px;height:20px;font-size:11px;border-radius:4px}.recent{gap:2px}
+.legend{gap:6px 9px;padding:9px 8px;font-size:11px}.legend p,.planText p,.bar p,footer{font-size:12px}
+.planText{padding:9px 3px}h2{font-size:19px}.bar{padding:0 3px;gap:7px}.bar a{white-space:nowrap}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:8px}.filters input{min-width:0;font-size:16px;grid-column:1/-1}
+.filters select,.filters button{height:40px;font-size:14px;padding:6px}.filters select:first-child{grid-column:1/-1}
+article{grid-template-columns:auto 1fr auto;padding:11px 9px;gap:8px;font-size:13px}.badge{padding:4px 5px;font-size:11px}
+.run small,.method small{font-size:11px}.method{font-size:12px}.run strong{white-space:nowrap}
+li{grid-template-columns:32px 1fr 45px 70px}li span,li time{font-size:12px}#match{padding:10px}
+}
+@media(max-width:510px){
+table tr>:nth-child(5),table tr>:nth-child(6),table tr>:nth-child(7){display:none}
+}
+@media(max-width:420px){
+tbody a span{max-width:5em}table{font-size:12px}tbody a{gap:3px}thead th{font-size:11px}
+table th:first-child{padding-left:4px}.plan small{font-size:10px}.legend{column-gap:6px}.run strong{font-size:12px}
+}
+@media(max-width:380px){
+table tr>:nth-child(8){display:none}
+}
+@media(max-width:355px){
+.plan small{font-size:9px}tbody a{display:block}tbody small{display:block}table th,table td{padding-inline:1px}tbody a span{max-width:6em}
+i{width:15px}.metrics span{padding-left:6px}.mast>span{font-size:10px}.legend{font-size:10px}
+}
+@media print{.filters,.bar a,footer a{display:none}body{background:#fff}main{width:100%}article{grid-template-columns:105px 1fr 85px minmax(300px,1.7fr);font-size:12px}}
+</style>
+</head>
+<body id="top">
+<header><div class="mast">
+<div class="brand"><svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="#59e3c0" stroke-width="2.3" aria-hidden="true"><circle cx="14" cy="14" r="11"/><circle cx="14" cy="14" r="6"/><path d="M14 0v8M14 20v8M0 14h8M20 14h8"/></svg> SciencesLoop</div>
+<span>3.2 · SEM Defect Hunt</span>
+</div></header>
+<main>
+<div class="lead"><div><h1>SEM 九题练习记录</h1><p>官方模拟器 · 练习不计分 · 点击题目查看逐轮反馈</p></div>
+<div class="metrics"><span><b>@@TOTAL@@</b>启动轮数</span><span><b>@@ANSWERS@@</b>提交次数</span><span><b>@@FRAMES@@</b>采集帧数</span><span><b>@@SKIP@@</b>未提交轮数</span></div></div>
+<section class="panel" aria-label="九题进度">
+<table aria-describedby="rule">
+<thead><tr><th scope="col">题目</th><th scope="col">轮数</th><th scope="col">首答<span>通过数 / 率</span></th><th scope="col">最终<span>通过数 / 率</span></th><th scope="col">最近 3 轮<span>旧 → 新</span></th><th class="plan" scope="col">验证批<span>首答</span></th><th class="plan" scope="col">复测批<span>首答</span></th><th class="plan" scope="col">稳定性<span>首答</span></th><th class="plan" scope="col">准确率<span>首答</span></th><th class="plan" scope="col">倾角批<span>首答</span></th></tr></thead>
+<tbody id="overview">@@LINES@@</tbody>
+<tfoot><tr><th scope="row">合计</th><td>@@TOTAL@@</td>@@FIRST@@@@FINAL@@<td>—</td>@@BATCH_TOTALS@@</tr></tfoot>
+</table>
+<div class="legend"><span><i class="ok">首</i>首答通过</span><span><i class="retry">补</i>补答通过</span><span><i class="miss">错</i>已答未过</span><span><i class="skip">–</i>未提交</span>
+<p id="rule">通过率按全部启动轮数计算，含未提交。最终通过含 @@RETRY@@ 轮补答通过。</p></div>
+</section>
+<div class="planText"><p><strong>验证批 · Q2 至 Q9</strong>　@@VALIDATION@@。</p>
+<p><strong>复测批 · Q4、Q5、Q8、Q9</strong>　@@FOLLOWUP@@。</p>
+<p><strong>稳定性批 · Q8、Q9</strong>　@@STABILITY@@。</p>
+<p><strong>准确率批 · Q8、Q9</strong>　@@ACCURACY@@。</p>
+<p><strong>倾角批 · Q9</strong>　@@ANGLE@@。</p></div>
+<p class="comparison">@@ANGLE_DETAIL@@</p>
+<p class="comparison">@@ACCURACY_DETAIL@@</p>
+<p class="comparison">@@STABILITY_DETAIL@@</p>
+<p class="comparison">@@COMPARISON@@ 验证批和复测批每题各 3 轮。表中秒数为首答耗时中位数，含取图、交互和网络等待。</p>
+<section id="details" tabindex="-1">
+<div class="bar"><div><h2 id="heading">逐轮记录</h2><p>同题按轮次倒序。耗时从启动累计到本次判定，帧号从 0 开始。Q1 双视野程序第 19–42 轮首答 24/24，逐帧视觉操作第 49–51 轮首答 3/3。</p></div><a href="#top">↑ 九题总览</a></div>
+<div class="panel">
+<div class="filters" id="filters" hidden>
+<select id="question" aria-label="题目"><option value="">全部题目</option>@@QUESTIONS@@</select>
+<select id="result" aria-label="结果"><option value="">全部结果</option><option value="nonfirst">首答未通过（含未提交）</option>
+<option value="ok">首答通过</option><option value="retry">补答通过</option><option value="miss">已答未过</option><option value="skip">未提交</option></select>
+<select id="batch" aria-label="批次"><option value="">全部批次</option><option value="base">前 98 轮</option><option value="validation">验证批 · Q2 至 Q9</option><option value="followup">复测批 · 四题</option><option value="stability">稳定性批 · Q8、Q9</option><option value="accuracy">准确率批 · Q8、Q9</option><option value="angle">倾角批 · Q9 第 30–37 轮</option></select>
+<input type="search" id="search" placeholder="搜索方法、反馈或轮次" aria-label="搜索方法、反馈或轮次">
+<button id="clear">清除筛选</button><button id="save">导出 CSV</button>
+</div>
+<p id="match" role="status">共 @@TOTAL@@ 轮，已答未过 @@MISS@@ 轮，未提交 @@SKIP@@ 轮。</p>
+<noscript><p>当前预览器不支持交互。所有记录已列在下方，也可在浏览器中打开文件进行筛选和导出。</p></noscript>
+<div id="items">@@DETAILS@@</div>
+</div>
+</section>
+<footer><span>仅统计同一操作员的练习。另一操作员仅采初始图的 9 轮和离线回放均未计入。练习通过表示符合容差，不能据此推算正式赛得分。</span><a href="#top">↑ 回到顶部</a></footer>
+</main>
+<script type="application/json" id="exportData">@@CSV@@</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const [head,...data] = JSON.parse(el('exportData').textContent);
+const articles = [...el('items').children];
+const tableRows = [...el('overview').rows];
+const controls = ['question','result','batch','search'].map(el);
+const [q,result,batch,search] = controls;
+const terms = articles.map((item,index)=>(item.textContent+' '+data[index].join(' ')).toLowerCase());
+let visible = [];
+function filter(){
+  const term = search.value.trim().toLowerCase();
+  visible = [];
+  let first=0, solved=0, skips=0;
+  articles.forEach((item,i)=>{
+    const r=item.dataset;
+    item.hidden = Boolean((q.value && q.value !== r.q) ||
+      (result.value === 'nonfirst' ? r.state === 'ok' : result.value && result.value !== r.state) ||
+      (batch.value && batch.value !== r.batch) || (term && !terms[i].includes(term)));
+    if(!item.hidden){
+      visible.push(data[i]); first+=data[i][7]; solved+=data[i][8]; skips+=r.state==='skip'?1:0;
+    }
+  });
+  const n=visible.length;
+  el('heading').textContent=q.value ? q.selectedOptions[0].textContent+' · 逐轮记录' : '逐轮记录';
+  el('match').textContent=n ? '筛选结果 '+n+' 轮　首答通过 '+first+'　最终通过 '+solved+'　未提交 '+skips : '没有符合条件的轮次。请更换条件或清除筛选。';
+  el('save').disabled=!n;
+  el('save').textContent='导出 CSV ('+n+')';
+  tableRows.forEach(row=>row.classList.toggle('chosen',row.dataset.q===q.value));
+}
+function reset(value=''){
+  controls.forEach(c=>c.value=''); q.value=value; filter();
+}
+function jump(){
+  const m=location.hash.match(/^#q([1-9])$/);
+  if(!m) return;
+  reset(m[1]);
+  el('details').focus({preventScroll:true}); el('details').scrollIntoView();
+}
+tableRows.forEach(row=>row.addEventListener('click',e=>{
+  e.preventDefault();
+  const hash='#q'+row.dataset.q;
+  if(location.hash===hash) jump(); else location.hash=hash;
+}));
+window.addEventListener('hashchange',jump);
+controls.forEach(c=>c.addEventListener(c===search?'input':'change',filter));
+el('clear').addEventListener('click',()=>reset());
+function cell(value){
+  let text=String(value??'');
+  if(/^\s*[=+\-@]/.test(text)) text="'"+text;
+  return '"'+text.replaceAll('"','""')+'"';
+}
+el('save').addEventListener('click',()=>{
+  const output=[head,...visible].map(row=>row.map(cell).join(',')).join('\r\n');
+  const href=URL.createObjectURL(new Blob(['\uFEFF',output],{type:'text/csv;charset=utf-8'}));
+  const link=document.createElement('a');
+  link.href=href;link.download='SEM_Practice_'+(q.value?'Q'+q.value:'all')+'_'+visible.length+'.csv';
+  document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(href),30000);
+});
+el('filters').hidden=false;
+filter();jump();
+</script>
+</body>
+</html>

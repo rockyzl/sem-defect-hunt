@@ -1,0 +1,118 @@
+{
+  "scope": "Offline practice. Q9 uses the first recorded locked9 candidate and all same-run scalar verdicts at inclusive 10% relative tolerance. No exact target is available. Q8 recovery means solved after a hold. Panel counts are aggregated from runs.json.",
+  "panels": {
+    "matches": 40,
+    "comparisons": 40,
+    "mismatches": 0
+  },
+  "q8": {
+    "runs": 5,
+    "holds": 3,
+    "recovered": 3,
+    "hold_first_pass": 3,
+    "automatic_first_pass": 2
+  },
+  "q9": {
+    "runs": 5,
+    "reviewed_first_pass": 2,
+    "unchanged": 3,
+    "before_review": {
+      "pass": 2,
+      "fail": 1,
+      "ambiguous": 1,
+      "abstained": 1
+    }
+  },
+  "runs": [
+    {
+      "q": 8,
+      "practice_run": 12,
+      "first_accepted": true,
+      "solved": true,
+      "hold": true,
+      "recovered": true
+    },
+    {
+      "q": 8,
+      "practice_run": 13,
+      "first_accepted": true,
+      "solved": true,
+      "hold": true,
+      "recovered": true
+    },
+    {
+      "q": 8,
+      "practice_run": 14,
+      "first_accepted": true,
+      "solved": true,
+      "hold": false,
+      "recovered": false
+    },
+    {
+      "q": 8,
+      "practice_run": 15,
+      "first_accepted": true,
+      "solved": true,
+      "hold": false,
+      "recovered": false
+    },
+    {
+      "q": 8,
+      "practice_run": 16,
+      "first_accepted": true,
+      "solved": true,
+      "hold": true,
+      "recovered": true
+    },
+    {
+      "q": 9,
+      "practice_run": 17,
+      "first_accepted": false,
+      "solved": false,
+      "verdict": "fail",
+      "basis": "exact",
+      "submitted_unchanged": true,
+      "advisory": true
+    },
+    {
+      "q": 9,
+      "practice_run": 18,
+      "first_accepted": false,
+      "solved": true,
+      "verdict": "abstained",
+      "basis": "no_candidate",
+      "submitted_unchanged": null,
+      "advisory": true
+    },
+    {
+      "q": 9,
+      "practice_run": 19,
+      "first_accepted": false,
+      "solved": true,
+      "verdict": "ambiguous",
+      "basis": "insufficient_feedback",
+      "submitted_unchanged": false,
+      "advisory": true
+    },
+    {
+      "q": 9,
+      "practice_run": 20,
+      "first_accepted": true,
+      "solved": true,
+      "verdict": "pass",
+      "basis": "exact",
+      "submitted_unchanged": true,
+      "advisory": false
+    },
+    {
+      "q": 9,
+      "practice_run": 21,
+      "first_accepted": true,
+      "solved": true,
+      "verdict": "pass",
+      "basis": "exact",
+      "submitted_unchanged": true,
+      "advisory": false
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "scope": "Eight archived Q9 R22-29 F12-17 prefixes. Each pair alternates order. Exact JSON equality for the complete reports, guards and comparison values. No additional trials, submissions or official verdicts.",
+  "limits": "Local timing includes PNG decode and per-call metadata. Excludes imports, archive staging, acquisition, network, score and cross-process transfer.",
+  "repeats_per_mode": 2,
+  "workers": 4,
+  "runs": [
+    {
+      "run": 22,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          2849.43,
+          2808.85
+        ],
+        "parallel": [
+          333.68,
+          285.9
+        ]
+      }
+    },
+    {
+      "run": 23,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          2701.79,
+          2977.28
+        ],
+        "parallel": [
+          280.9,
+          276.77
+        ]
+      }
+    },
+    {
+      "run": 24,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          2839.07,
+          2815.66
+        ],
+        "parallel": [
+          282.65,
+          255.74
+        ]
+      }
+    },
+    {
+      "run": 25,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          3159.28,
+          3725.27
+        ],
+        "parallel": [
+          263.41,
+          263.72
+        ]
+      }
+    },
+    {
+      "run": 26,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          3041.34,
+          3177.86
+        ],
+        "parallel": [
+          350.81,
+          261.8
+        ]
+      }
+    },
+    {
+      "run": 27,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          2996.58,
+          3213.43
+        ],
+        "parallel": [
+          276.47,
+          271.54
+        ]
+      }
+    },
+    {
+      "run": 28,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          2950.81,
+          2833.78
+        ],
+        "parallel": [
+          266.28,
+          318.44
+        ]
+      }
+    },
+    {
+      "run": 29,
+      "all_fields_identical": true,
+      "ms": {
+        "serial": [
+          2770.2,
+          3281.75
+        ],
+        "parallel": [
+          350.32,
+          259.22
+        ]
+      }
+    }
+  ],
+  "median_of_run_medians_ms": {
+    "serial": 2959.14,
+    "parallel": 285.6
+  }
+}

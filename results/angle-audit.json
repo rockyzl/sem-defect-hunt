@@ -1,0 +1,267 @@
+{
+  "scope": "Eight official practice specimens. A reviewed first answer is one observation. Alternate methods are constrained only by same-sample binary feedback under the 10% relative tolerance. Ambiguous does not mean accepted. All image cues share pixels.",
+  "all": {
+    "n": 8,
+    "first": 8,
+    "solved": 8
+  },
+  "narrow": {
+    "n": 2,
+    "first": 2,
+    "solved": 2
+  },
+  "ordinary": {
+    "n": 6,
+    "first": 6,
+    "solved": 6
+  },
+  "guard_holds": 2,
+  "edge_alerts": 7,
+  "selections": {
+    "vote": 6,
+    "profile": 1,
+    "manual": 1
+  },
+  "outcomes": {
+    "primary": {
+      "ambiguous": 4,
+      "abstained": 2,
+      "pass": 2
+    },
+    "review": {
+      "ambiguous": 5,
+      "abstained": 2,
+      "pass": 1
+    },
+    "area": {
+      "ambiguous": 8
+    },
+    "vote": {
+      "pass": 6,
+      "abstained": 2
+    },
+    "profile": {
+      "abstained": 7,
+      "pass": 1
+    },
+    "contact": {
+      "ambiguous": 6,
+      "fail": 1,
+      "abstained": 1
+    },
+    "rise_to_tail": {
+      "abstained": 7,
+      "fail": 1
+    }
+  },
+  "panels": {
+    "checked": 4,
+    "matched": 4,
+    "reused": 28
+  },
+  "client_first_median_s": 92.99,
+  "server_last_frame_median_s": 45.34,
+  "runs": [
+    {
+      "q": 9,
+      "practice_run": 30,
+      "first": true,
+      "solved": true,
+      "source": "vote",
+      "narrow": false,
+      "review_hold": false,
+      "edge_alert": true,
+      "profile_mode": "hold",
+      "profile_pairs": 0,
+      "same_regime": true,
+      "outcomes": {
+        "primary": "ambiguous",
+        "review": "ambiguous",
+        "area": "ambiguous",
+        "vote": "pass",
+        "profile": "abstained",
+        "contact": "ambiguous",
+        "rise_to_tail": "abstained"
+      },
+      "matched_first": [
+        "vote"
+      ]
+    },
+    {
+      "q": 9,
+      "practice_run": 31,
+      "first": true,
+      "solved": true,
+      "source": "profile",
+      "narrow": true,
+      "review_hold": true,
+      "edge_alert": true,
+      "profile_mode": "crest_to_tail",
+      "profile_pairs": 3,
+      "same_regime": true,
+      "outcomes": {
+        "primary": "abstained",
+        "review": "abstained",
+        "area": "ambiguous",
+        "vote": "abstained",
+        "profile": "pass",
+        "contact": "fail",
+        "rise_to_tail": "fail"
+      },
+      "matched_first": [
+        "profile"
+      ]
+    },
+    {
+      "q": 9,
+      "practice_run": 32,
+      "first": true,
+      "solved": true,
+      "source": "vote",
+      "narrow": false,
+      "review_hold": false,
+      "edge_alert": true,
+      "profile_mode": "hold",
+      "profile_pairs": 0,
+      "same_regime": true,
+      "outcomes": {
+        "primary": "ambiguous",
+        "review": "ambiguous",
+        "area": "ambiguous",
+        "vote": "pass",
+        "profile": "abstained",
+        "contact": "ambiguous",
+        "rise_to_tail": "abstained"
+      },
+      "matched_first": [
+        "vote"
+      ]
+    },
+    {
+      "q": 9,
+      "practice_run": 33,
+      "first": true,
+      "solved": true,
+      "source": "manual",
+      "narrow": true,
+      "review_hold": true,
+      "edge_alert": true,
+      "profile_mode": "hold",
+      "profile_pairs": 1,
+      "same_regime": false,
+      "outcomes": {
+        "primary": "abstained",
+        "review": "abstained",
+        "area": "ambiguous",
+        "vote": "abstained",
+        "profile": "abstained",
+        "contact": "abstained",
+        "rise_to_tail": "abstained"
+      },
+      "matched_first": []
+    },
+    {
+      "q": 9,
+      "practice_run": 34,
+      "first": true,
+      "solved": true,
+      "source": "vote",
+      "narrow": false,
+      "review_hold": false,
+      "edge_alert": false,
+      "profile_mode": "hold",
+      "profile_pairs": 0,
+      "same_regime": true,
+      "outcomes": {
+        "primary": "pass",
+        "review": "pass",
+        "area": "ambiguous",
+        "vote": "pass",
+        "profile": "abstained",
+        "contact": "ambiguous",
+        "rise_to_tail": "abstained"
+      },
+      "matched_first": [
+        "primary",
+        "review",
+        "vote"
+      ]
+    },
+    {
+      "q": 9,
+      "practice_run": 35,
+      "first": true,
+      "solved": true,
+      "source": "vote",
+      "narrow": false,
+      "review_hold": false,
+      "edge_alert": true,
+      "profile_mode": "hold",
+      "profile_pairs": 0,
+      "same_regime": true,
+      "outcomes": {
+        "primary": "pass",
+        "review": "ambiguous",
+        "area": "ambiguous",
+        "vote": "pass",
+        "profile": "abstained",
+        "contact": "ambiguous",
+        "rise_to_tail": "abstained"
+      },
+      "matched_first": [
+        "primary",
+        "vote"
+      ]
+    },
+    {
+      "q": 9,
+      "practice_run": 36,
+      "first": true,
+      "solved": true,
+      "source": "vote",
+      "narrow": false,
+      "review_hold": false,
+      "edge_alert": true,
+      "profile_mode": "hold",
+      "profile_pairs": 0,
+      "same_regime": true,
+      "outcomes": {
+        "primary": "ambiguous",
+        "review": "ambiguous",
+        "area": "ambiguous",
+        "vote": "pass",
+        "profile": "abstained",
+        "contact": "ambiguous",
+        "rise_to_tail": "abstained"
+      },
+      "matched_first": [
+        "vote"
+      ]
+    },
+    {
+      "q": 9,
+      "practice_run": 37,
+      "first": true,
+      "solved": true,
+      "source": "vote",
+      "narrow": false,
+      "review_hold": false,
+      "edge_alert": true,
+      "profile_mode": "hold",
+      "profile_pairs": 0,
+      "same_regime": true,
+      "outcomes": {
+        "primary": "ambiguous",
+        "review": "ambiguous",
+        "area": "ambiguous",
+        "vote": "pass",
+        "profile": "abstained",
+        "contact": "ambiguous",
+        "rise_to_tail": "abstained"
+      },
+      "matched_first": [
+        "vote"
+      ]
+    }
+  ]
+}

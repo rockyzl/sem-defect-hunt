@@ -1,0 +1,3139 @@
+[
+  {
+    "q": 1,
+    "run": 1,
+    "method": "交互调试",
+    "frames": 7,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 108.01,
+        "frame": 3
+      },
+      {
+        "ok": false,
+        "feedback": "target too small in the image",
+        "s": 201.21,
+        "frame": 5
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 229.7,
+        "frame": 6
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Practice_01_2026-12-17.zip",
+    "note": "中途重连，累计耗时为近似值。"
+  },
+  {
+    "q": 1,
+    "run": 2,
+    "method": "程序提名与交互复核",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 47.47,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_01_2026-12-17.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 3,
+    "method": "程序提名与交互复核",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 71.22,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_01_2026-12-17.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 4,
+    "method": "单视野自动定位",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 34.07,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_01_2026-12-17.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 5,
+    "method": "单视野自动定位",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 34.73,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_01_2026-12-17.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 6,
+    "method": "单视野自动定位",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 37.22,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_01_2026-12-17.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 7,
+    "method": "单视野自动定位",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 6.133,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 8,
+    "method": "单视野自动定位",
+    "frames": 1,
+    "attempts": [],
+    "first": false,
+    "solved": false,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": "候选不唯一或缺失，未提交。"
+  },
+  {
+    "q": 1,
+    "run": 9,
+    "method": "单视野自动定位",
+    "frames": 1,
+    "attempts": [],
+    "first": false,
+    "solved": false,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": "候选不唯一或缺失，未提交。"
+  },
+  {
+    "q": 1,
+    "run": 10,
+    "method": "单视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.622,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 11,
+    "method": "单视野自动定位",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 5.936,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 12,
+    "method": "单视野自动定位",
+    "frames": 1,
+    "attempts": [],
+    "first": false,
+    "solved": false,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": "候选不唯一或缺失，未提交。"
+  },
+  {
+    "q": 1,
+    "run": 13,
+    "method": "单视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.65,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 14,
+    "method": "单视野自动定位",
+    "frames": 1,
+    "attempts": [],
+    "first": false,
+    "solved": false,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": "候选不唯一或缺失，未提交。"
+  },
+  {
+    "q": 1,
+    "run": 15,
+    "method": "单视野自动定位",
+    "frames": 1,
+    "attempts": [],
+    "first": false,
+    "solved": false,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": "候选不唯一或缺失，未提交。"
+  },
+  {
+    "q": 1,
+    "run": 16,
+    "method": "单视野自动定位",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 5.958,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 17,
+    "method": "单视野自动定位",
+    "frames": 1,
+    "attempts": [],
+    "first": false,
+    "solved": false,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": "候选不唯一或缺失，未提交。"
+  },
+  {
+    "q": 1,
+    "run": 18,
+    "method": "单视野自动定位",
+    "frames": 1,
+    "attempts": [],
+    "first": false,
+    "solved": false,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": "候选不唯一或缺失，未提交。"
+  },
+  {
+    "q": 1,
+    "run": 19,
+    "method": "双视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 9.596,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 20,
+    "method": "双视野自动定位",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 12.399,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 21,
+    "method": "双视野自动定位",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 11.847,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 22,
+    "method": "双视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.799,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 23,
+    "method": "双视野自动定位",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.77,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 24,
+    "method": "双视野自动定位",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.674,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 25,
+    "method": "双视野自动定位",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.534,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 26,
+    "method": "双视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.298,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 27,
+    "method": "双视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.216,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 28,
+    "method": "双视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.012,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 29,
+    "method": "双视野自动定位",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.472,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 30,
+    "method": "双视野自动定位",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.659,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 31,
+    "method": "双视野定位与提交前复核",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.859,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 32,
+    "method": "双视野定位与提交前复核",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.604,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 33,
+    "method": "双视野定位与提交前复核",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.695,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 34,
+    "method": "双视野定位与提交前复核",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.454,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 35,
+    "method": "双视野定位与提交前复核",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.909,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 36,
+    "method": "双视野定位与提交前复核",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.902,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 37,
+    "method": "双视野定位与提交前复核",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.424,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 38,
+    "method": "双视野定位与提交前复核",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.718,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 39,
+    "method": "双视野定位与提交前复核",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.74,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 40,
+    "method": "双视野定位与提交前复核",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 12.635,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 41,
+    "method": "双视野定位与提交前复核",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 8.594,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 42,
+    "method": "双视野定位与提交前复核",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.106,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 43,
+    "method": "开局单帧盲答与程序补答",
+    "frames": 5,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 29.507,
+        "frame": 0
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 39.593,
+        "frame": 4
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 44,
+    "method": "开局单帧盲答与程序补答",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 146.464,
+        "frame": 0
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 155.129,
+        "frame": 3
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 45,
+    "method": "开局单帧盲答与程序补答",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 40.804,
+        "frame": 0
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 50.423,
+        "frame": 3
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 46,
+    "method": "开局单帧盲答与程序补答",
+    "frames": 5,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 34.197,
+        "frame": 0
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 46.704,
+        "frame": 4
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 47,
+    "method": "开局单帧盲答与程序补答",
+    "frames": 5,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 35.614,
+        "frame": 0
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 48.281,
+        "frame": 4
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 48,
+    "method": "开局单帧盲答与程序补答",
+    "frames": 5,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 50.383,
+        "frame": 0
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 61.969,
+        "frame": 4
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_particle_48_evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 49,
+    "method": "视觉模型逐帧操作",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 70.094,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "field-evaluation.json",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 50,
+    "method": "视觉模型逐帧操作",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 78.793,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "field-evaluation.json",
+    "note": ""
+  },
+  {
+    "q": 1,
+    "run": 51,
+    "method": "视觉模型逐帧操作",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 82.233,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "field-evaluation.json",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 52.664,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 2,
+    "method": "五题复测与数值测量",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 47.068,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 3,
+    "method": "五题复测与数值测量",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 30.016,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 4,
+    "method": "五题复测与数值测量",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 38.205,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 5,
+    "method": "双探测器径向测径",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 38.809,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Paired_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 6,
+    "method": "双探测器径向测径",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 31.407,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Paired_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 7,
+    "method": "双探测器径向测径",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 35.027,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Paired_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 8,
+    "method": "双视野筛选与低剂量径向测量",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 16.552,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 9,
+    "method": "双视野筛选与低剂量径向测量",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 17.361,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 2,
+    "run": 10,
+    "method": "双视野筛选与低剂量径向测量",
+    "frames": 4,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 17.528,
+        "frame": 3
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 3,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 16.419,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 3,
+    "run": 2,
+    "method": "五题复测与数值测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 42.273,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 3,
+    "run": 3,
+    "method": "五题复测与数值测量",
+    "frames": 6,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 77.992,
+        "frame": 5
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 3,
+    "run": 4,
+    "method": "五题复测与数值测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 26.756,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 3,
+    "run": 5,
+    "method": "焊盘候选与裂纹弧长中点",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.394,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 3,
+    "run": 6,
+    "method": "焊盘候选与裂纹弧长中点",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 13.071,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 3,
+    "run": 7,
+    "method": "焊盘候选与裂纹弧长中点",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 12.576,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 31,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 168.711,
+        "frame": 18
+      },
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 336.189,
+        "frame": 30
+      },
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 364.981,
+        "frame": 30
+      }
+    ],
+    "first": false,
+    "solved": false,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 2,
+    "method": "初次探索与交互测量",
+    "frames": 7,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 37.762,
+        "frame": 4
+      },
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 50.28,
+        "frame": 5
+      },
+      {
+        "ok": false,
+        "feedback": "target too small in the image",
+        "s": 77.492,
+        "frame": 6
+      }
+    ],
+    "first": false,
+    "solved": false,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 3,
+    "method": "初次探索与交互测量",
+    "frames": 9,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 85.586,
+        "frame": 7
+      },
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 106.562,
+        "frame": 7
+      },
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 125.713,
+        "frame": 8
+      }
+    ],
+    "first": false,
+    "solved": false,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 4,
+    "method": "初次探索与交互测量",
+    "frames": 16,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 329.199,
+        "frame": 15
+      },
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 332.807,
+        "frame": 15
+      },
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 345.72,
+        "frame": 15
+      }
+    ],
+    "first": false,
+    "solved": false,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 5,
+    "method": "初次探索与交互测量",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 61.336,
+        "frame": 6
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 118.833,
+        "frame": 13
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 6,
+    "method": "四题复测与交互复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 91.75,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 7,
+    "method": "四题复测与交互复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 48.944,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 8,
+    "method": "四题复测与交互复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 55.984,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 9,
+    "method": "三视野 M4 断口与双倍率复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 59.178,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 10,
+    "method": "三视野 M4 断口与双倍率复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 54.262,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 11,
+    "method": "三视野 M4 断口与双倍率复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 60.608,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 12,
+    "method": "三视野 M4 断口与双倍率复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 59.677,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 13,
+    "method": "三视野 M4 断口与双倍率复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 64.84,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 4,
+    "run": 14,
+    "method": "三视野 M4 断口与双倍率复核",
+    "frames": 11,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 44.831,
+        "frame": 10
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 8,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 23.133,
+        "frame": 1
+      },
+      {
+        "ok": false,
+        "feedback": "target too small in the image",
+        "s": 31.709,
+        "frame": 2
+      },
+      {
+        "ok": false,
+        "feedback": "target too small in the image",
+        "s": 60.342,
+        "frame": 7
+      }
+    ],
+    "first": false,
+    "solved": false,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 2,
+    "method": "初次探索与交互测量",
+    "frames": 9,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 145.489,
+        "frame": 8
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 3,
+    "method": "四题复测与交互复核",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 64.196,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 4,
+    "method": "四题复测与交互复核",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 81.671,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 5,
+    "method": "四题复测与交互复核",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 73.252,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 6,
+    "method": "M3 条带亮斑与双探测器接触检查",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 49.786,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 7,
+    "method": "M3 条带亮斑与双探测器接触检查",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 54.358,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 8,
+    "method": "M3 条带亮斑与双探测器接触检查",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 52.723,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 5,
+    "run": 9,
+    "method": "M3 条带亮斑与双探测器接触检查",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 57.935,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": "程序拟合颗粒边缘，目检复核 M3 层和相邻导线两侧接触。"
+  },
+  {
+    "q": 5,
+    "run": 10,
+    "method": "M3 条带亮斑与双探测器接触检查",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 54.749,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": "程序拟合颗粒边缘，目检复核 M3 层和相邻导线两侧接触。"
+  },
+  {
+    "q": 5,
+    "run": 11,
+    "method": "M3 条带亮斑与双探测器接触检查",
+    "frames": 12,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 55.031,
+        "frame": 11
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": "程序拟合颗粒边缘，目检复核 M3 层和相邻导线两侧接触。"
+  },
+  {
+    "q": 6,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 17.181,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 6,
+    "run": 2,
+    "method": "五题复测与数值测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 29.589,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 6,
+    "run": 3,
+    "method": "五题复测与数值测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 25.498,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 6,
+    "run": 4,
+    "method": "五题复测与数值测量",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 41.69,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 6,
+    "run": 5,
+    "method": "刻蚀区四边与方块中心",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 16.763,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 6,
+    "run": 6,
+    "method": "刻蚀区四边与方块中心",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 14.217,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 6,
+    "run": 7,
+    "method": "刻蚀区四边与方块中心",
+    "frames": 3,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 15.592,
+        "frame": 2
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 7,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 21.888,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 7,
+    "run": 2,
+    "method": "五题复测与数值测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 25.476,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 7,
+    "run": 3,
+    "method": "五题复测与数值测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 27.958,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 7,
+    "run": 4,
+    "method": "五题复测与数值测量",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 26.423,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 7,
+    "run": 5,
+    "method": "薄膜四边与边长均值",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 13.379,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 7,
+    "run": 6,
+    "method": "薄膜四边与边长均值",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 14.038,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 7,
+    "run": 7,
+    "method": "薄膜四边与边长均值",
+    "frames": 2,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 10.937,
+        "frame": 1
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 9,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "not at the target",
+        "s": 25.031,
+        "frame": 3
+      },
+      {
+        "ok": false,
+        "feedback": "target too small in the image",
+        "s": 92.423,
+        "frame": 7
+      },
+      {
+        "ok": false,
+        "feedback": "target not sharp",
+        "s": 102.479,
+        "frame": 8
+      }
+    ],
+    "first": false,
+    "solved": false,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 2,
+    "method": "初次探索与交互测量",
+    "frames": 13,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 168.734,
+        "frame": 12
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 3,
+    "method": "四题复测与交互复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 71.423,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 4,
+    "method": "四题复测与交互复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 74.45,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 5,
+    "method": "四题复测与交互复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 89.616,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 6,
+    "method": "交互筛查两像素信号与双倍率复拍",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 113.503,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": "低倍图上只有一行两像素。程序没有找到候选，复查行残差，放大两次后确认。"
+  },
+  {
+    "q": 8,
+    "run": 7,
+    "method": "交互筛查两像素信号与双倍率复拍",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 125.692,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": "梳齿区较窄，固定裁剪漏检。分左右区查看行残差，双倍率复核位置和间隙。"
+  },
+  {
+    "q": 8,
+    "run": 8,
+    "method": "双梳区定位与两档 ETD 复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 67.195,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 9,
+    "method": "双梳区定位与两档 ETD 复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 55.987,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 10,
+    "method": "双梳区定位与两档 ETD 复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 58.579,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 8,
+    "run": 11,
+    "method": "现场调整竖条筛选后双倍率复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 87.535,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": "总览竖条高约 190 px，原筛选上限 180 px。提交前调整筛选，双倍率复核中心相差 0.006 µm。该轮属于开发样品。"
+  },
+  {
+    "q": 8,
+    "run": 12,
+    "method": "程序暂停后交互复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 110.105,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "弱信号需复核候选区域。",
+    "review": "interactive recovery"
+  },
+  {
+    "q": 8,
+    "run": 13,
+    "method": "程序暂停后交互复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 95.519,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "弱信号需复核候选区域。",
+    "review": "interactive recovery"
+  },
+  {
+    "q": 8,
+    "run": 14,
+    "method": "程序独立定位与双倍率复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 63.563,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "两档倍率下定位一致。",
+    "review": "automatic"
+  },
+  {
+    "q": 8,
+    "run": 15,
+    "method": "程序独立定位与双倍率复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 69.088,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "两档倍率下定位一致。",
+    "review": "automatic"
+  },
+  {
+    "q": 8,
+    "run": 16,
+    "method": "程序暂停后交互复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 141.088,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "弱信号需复核候选区域。",
+    "review": "interactive recovery"
+  },
+  {
+    "q": 8,
+    "run": 17,
+    "method": "程序独立定位与双倍率复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 59.858,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "两档倍率下定位一致。",
+    "review": "automatic"
+  },
+  {
+    "q": 8,
+    "run": 18,
+    "method": "程序独立定位与双倍率复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 52.175,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "两档倍率下定位一致。",
+    "review": "automatic"
+  },
+  {
+    "q": 8,
+    "run": 19,
+    "method": "程序独立定位与双倍率复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 61.204,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "两档倍率下定位一致。",
+    "review": "automatic"
+  },
+  {
+    "q": 8,
+    "run": 20,
+    "method": "程序独立定位与双倍率复核",
+    "frames": 14,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 70.228,
+        "frame": 13
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "弱信号需复核候选区域。",
+    "review": "automatic"
+  },
+  {
+    "q": 9,
+    "run": 1,
+    "method": "初次探索与交互测量",
+    "frames": 46,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 250.156,
+        "frame": 43
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 283.799,
+        "frame": 45
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Practice_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 2,
+    "method": "四题复测与交互复核",
+    "frames": 19,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 135.663,
+        "frame": 16
+      },
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 140.571,
+        "frame": 16
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 329.933,
+        "frame": 18
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 3,
+    "method": "四题复测与交互复核",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 124.895,
+        "frame": 17
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 144.008,
+        "frame": 17
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 4,
+    "method": "四题复测与交互复核",
+    "frames": 15,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 103.05,
+        "frame": 14
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_First_Try_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 5,
+    "method": "五题复测与数值测量",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 142.005,
+        "frame": 17
+      },
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 145.677,
+        "frame": 17
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 164.727,
+        "frame": 17
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 6,
+    "method": "五题复测与数值测量",
+    "frames": 15,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 91.244,
+        "frame": 14
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 7,
+    "method": "五题复测与数值测量",
+    "frames": 15,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 77.512,
+        "frame": 14
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Five_Task_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 8,
+    "method": "双探测器配对与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 123.427,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Paired_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 9,
+    "method": "双探测器配对与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 103.622,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Paired_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 10,
+    "method": "双探测器配对与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 95.914,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Paired_Evidence.zip",
+    "note": ""
+  },
+  {
+    "q": 9,
+    "run": 11,
+    "method": "同柱双探测器与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 93.071,
+        "frame": 17
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 102.045,
+        "frame": 17
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": "三根柱的两种探测器读数很接近，首答仍偏低。上调估计后第二答通过。"
+  },
+  {
+    "q": 9,
+    "run": 12,
+    "method": "同柱双探测器与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 85.952,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": "双峰不清楚，按外沿和整段亮带宽度综合判断。"
+  },
+  {
+    "q": 9,
+    "run": 13,
+    "method": "同柱双探测器与交互选边",
+    "frames": 22,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 126.361,
+        "frame": 21
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Validation_Evidence.zip",
+    "note": "外缘有歧义，改焦后在两根柱上各复拍一对图，再判断倾角。"
+  },
+  {
+    "q": 9,
+    "run": 14,
+    "method": "同柱双探测器与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 108.671,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": "ETD 接触边缘证据不足。复核 InLens 三柱和径向梯度后选值。"
+  },
+  {
+    "q": 9,
+    "run": 15,
+    "method": "同柱双探测器与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 90.664,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": "两通道落沿与接触边界分开评估，复核外侧边缘后选值。"
+  },
+  {
+    "q": 9,
+    "run": 16,
+    "method": "同柱双探测器与交互选边",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 99.933,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Followup_Evidence.zip",
+    "note": "两通道均有双峰。警惕共用同一条偏内的边，复核接触宽度后选值。"
+  },
+  {
+    "q": 9,
+    "run": 17,
+    "method": "同柱双探测器与交互选角",
+    "frames": 22,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 131.809,
+        "frame": 21
+      },
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 139.612,
+        "frame": 21
+      },
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 144.512,
+        "frame": 21
+      }
+    ],
+    "first": false,
+    "solved": false,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 18,
+    "method": "同柱双探测器与交互选角",
+    "frames": 22,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 124.082,
+        "frame": 21
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 131.422,
+        "frame": 21
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 19,
+    "method": "同柱双探测器与交互选角",
+    "frames": 22,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 217.968,
+        "frame": 21
+      },
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 224.525,
+        "frame": 21
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 229.974,
+        "frame": 21
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 20,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 113.835,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 21,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 84.938,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Stability_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 22,
+    "method": "同柱双探测器与交互选角",
+    "frames": 22,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 104.255,
+        "frame": 21
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 23,
+    "method": "同柱双探测器与交互选角",
+    "frames": 20,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 89.187,
+        "frame": 19
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 24,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 99.154,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 25,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 82.17,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 26,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 79.866,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 27,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 86.53,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 28,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 86.069,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 29,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": false,
+        "feedback": "value out of tolerance",
+        "s": 96.59,
+        "frame": 17
+      },
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 104.338,
+        "frame": 17
+      }
+    ],
+    "first": false,
+    "solved": true,
+    "source": "SEM_Accuracy_Evidence.zip",
+    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 30,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 93.428,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 31,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 92.553,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 32,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 85.219,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 33,
+    "method": "同柱双探测器与交互选角",
+    "frames": 22,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 113.519,
+        "frame": 21
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 34,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 107.272,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 35,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 89.199,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 36,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 114.174,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  },
+  {
+    "q": 9,
+    "run": 37,
+    "method": "同柱双探测器与交互选角",
+    "frames": 18,
+    "attempts": [
+      {
+        "ok": true,
+        "feedback": "correct",
+        "s": 82.719,
+        "frame": 17
+      }
+    ],
+    "first": true,
+    "solved": true,
+    "source": "SEM_Angle_Evidence.zip",
+    "note": "对照同一根柱的两种探测器图像。",
+    "review": "interactive angle selection"
+  }
+]

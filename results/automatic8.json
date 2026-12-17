@@ -1,0 +1,46 @@
+{
+  "scope": "Post-batch prefix replay of four official practice runs. No additional trials.",
+  "limits": "Uses recorded calibration. Local time includes native image decoding, excludes imports, acquisition, network and scoring. Agreement is with the submitted pixel. Exact truth is unavailable.",
+  "runs": [
+    {
+      "run": 17,
+      "route": "one_row",
+      "commands_matched": 4,
+      "candidate": true,
+      "replay_ms": 974.7,
+      "matches_first_submission": true,
+      "recorded_first_accepted": true
+    },
+    {
+      "run": 18,
+      "route": "standard",
+      "commands_matched": 4,
+      "candidate": true,
+      "replay_ms": 539.15,
+      "matches_first_submission": true,
+      "recorded_first_accepted": true
+    },
+    {
+      "run": 19,
+      "route": "one_row",
+      "commands_matched": 4,
+      "candidate": true,
+      "replay_ms": 835.21,
+      "matches_first_submission": true,
+      "recorded_first_accepted": true
+    },
+    {
+      "run": 20,
+      "route": "fallback",
+      "commands_matched": 4,
+      "candidate": true,
+      "replay_ms": 1299.07,
+      "matches_first_submission": true,
+      "recorded_first_accepted": true
+    }
+  ],
+  "predicted": 4,
+  "same_as_first": 4,
+  "same_and_accepted": 4,
+  "median_replay_ms": 904.96
+}

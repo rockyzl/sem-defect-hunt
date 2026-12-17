@@ -1,0 +1,122 @@
+{
+  "scope": "Development only. R8-21. Binary verdicts constrain possible targets. An ambiguous result is not an accepted answer. A narrow band needs an independent view. Leave-one-out excludes only the held-out proxy from fitting. Signal design uses this set.",
+  "runs": [
+    {
+      "run": 8,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 9,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 10,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 11,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 12,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 13,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 14,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 15,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 16,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 17,
+      "pairs": 3,
+      "review": "narrow or halo, independent view required",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 18,
+      "pairs": 2,
+      "review": "narrow or halo, independent view required",
+      "leave_one_out": "fail",
+      "fixed_fit": "fail"
+    },
+    {
+      "run": 19,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 20,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    },
+    {
+      "run": 21,
+      "pairs": 3,
+      "review": "cross-check only",
+      "leave_one_out": "ambiguous",
+      "fixed_fit": "ambiguous"
+    }
+  ],
+  "fitted_on_accepted_proxies": 13,
+  "unrounded_fit": [
+    0.011220141743971207,
+    -10.902874883484458
+  ],
+  "fixed_coefficients": [
+    0.0112,
+    -10.0
+  ],
+  "summary": {
+    "leave_one_out": {
+      "ambiguous": 13,
+      "fail": 1
+    },
+    "fixed_fit": {
+      "ambiguous": 13,
+      "fail": 1
+    }
+  }
+}

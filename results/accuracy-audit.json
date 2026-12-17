@@ -1,0 +1,211 @@
+{
+  "scope": "Q8 autonomous, Q9 interactive. Secondary aid checked only from R24. Ambiguous means binary feedback does not determine acceptance. Reused reads have no live comparison. No causal time savings estimated.",
+  "first": 11,
+  "final": 12,
+  "panels": {
+    "skipped": 40,
+    "matched": 8,
+    "compared": 8
+  },
+  "timing": [
+    {
+      "q": 8,
+      "client_median": 60.531,
+      "server_at_last_frame_median": 32.605
+    },
+    {
+      "q": 9,
+      "client_median": 87.858,
+      "server_at_last_frame_median": 44.425
+    }
+  ],
+  "q9": {
+    "unchanged": 3,
+    "alerts": 8,
+    "counters": {
+      "edge": {
+        "ambiguous": 3,
+        "pass": 3,
+        "abstained": 2
+      },
+      "area": {
+        "pass": 2,
+        "ambiguous": 6
+      },
+      "secondary": {
+        "abstained": 3,
+        "pass": 1,
+        "ambiguous": 1,
+        "fail": 1
+      }
+    }
+  },
+  "runs": [
+    {
+      "q": 8,
+      "practice_run": 17,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 0,
+      "requests_through_first": 76,
+      "automatic": true,
+      "backup_used": false
+    },
+    {
+      "q": 8,
+      "practice_run": 18,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 72,
+      "automatic": true,
+      "backup_used": false
+    },
+    {
+      "q": 8,
+      "practice_run": 19,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 72,
+      "automatic": true,
+      "backup_used": false
+    },
+    {
+      "q": 8,
+      "practice_run": 20,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 72,
+      "automatic": true,
+      "backup_used": true
+    },
+    {
+      "q": 9,
+      "practice_run": 22,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 0,
+      "requests_through_first": 108,
+      "edge_alert": true,
+      "unchanged": false,
+      "edge": "ambiguous",
+      "area": "pass",
+      "narrow": false,
+      "tilted_frames": 2,
+      "tilt_holds": 2
+    },
+    {
+      "q": 9,
+      "practice_run": 23,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 96,
+      "edge_alert": true,
+      "unchanged": true,
+      "edge": "pass",
+      "area": "ambiguous",
+      "narrow": false,
+      "tilted_frames": 2,
+      "tilt_holds": 2
+    },
+    {
+      "q": 9,
+      "practice_run": 24,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 88,
+      "edge_alert": true,
+      "unchanged": false,
+      "edge": "abstained",
+      "area": "ambiguous",
+      "narrow": false,
+      "tilted_frames": 0,
+      "route": "inspect conflicting edges",
+      "secondary": "abstained"
+    },
+    {
+      "q": 9,
+      "practice_run": 25,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 88,
+      "edge_alert": true,
+      "unchanged": false,
+      "edge": "ambiguous",
+      "area": "ambiguous",
+      "narrow": false,
+      "tilted_frames": 0,
+      "route": "inspect conflicting edges",
+      "secondary": "abstained"
+    },
+    {
+      "q": 9,
+      "practice_run": 26,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 88,
+      "edge_alert": true,
+      "unchanged": true,
+      "edge": "pass",
+      "area": "ambiguous",
+      "narrow": false,
+      "tilted_frames": 0,
+      "route": "retain edge reading",
+      "secondary": "pass"
+    },
+    {
+      "q": 9,
+      "practice_run": 27,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 88,
+      "edge_alert": true,
+      "unchanged": false,
+      "edge": "ambiguous",
+      "area": "pass",
+      "narrow": true,
+      "tilted_frames": 0,
+      "route": "unresolved narrow band",
+      "secondary": "abstained"
+    },
+    {
+      "q": 9,
+      "practice_run": 28,
+      "first": true,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 88,
+      "edge_alert": true,
+      "unchanged": true,
+      "edge": "pass",
+      "area": "ambiguous",
+      "narrow": false,
+      "tilted_frames": 0,
+      "route": "diffuse signal check",
+      "secondary": "ambiguous"
+    },
+    {
+      "q": 9,
+      "practice_run": 29,
+      "first": false,
+      "solved": true,
+      "reads_skipped": 4,
+      "requests_through_first": 88,
+      "edge_alert": true,
+      "unchanged": false,
+      "edge": "abstained",
+      "area": "ambiguous",
+      "narrow": true,
+      "tilted_frames": 0,
+      "route": "weak outer hypothesis",
+      "secondary": "fail"
+    }
+  ]
+}

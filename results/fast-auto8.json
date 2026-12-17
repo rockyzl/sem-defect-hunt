@@ -1,0 +1,104 @@
+{
+  "scope": "Same four archived Q8 trials. Each pair alternates order across runs and repeats. All paths matched four logged commands and the same first pixel before grading.",
+  "limits": "Local prefix replay includes PNG decode, excludes imports, acquisition, instrument control and network. Shared host load affects duration. Repeated replays add no new accuracy evidence.",
+  "repeats_per_mode": 4,
+  "workers": 4,
+  "median_of_run_medians": {
+    "serial_ms": 731.99,
+    "parallel_ms": 424.15
+  },
+  "runs": [
+    {
+      "run": 17,
+      "route": "one_row",
+      "commands_matched": 4,
+      "first_pixel_matched": true,
+      "first_accepted": true,
+      "timings_ms": {
+        "serial": [
+          1020.41,
+          629.22,
+          735.42,
+          707.97
+        ],
+        "parallel": [
+          604.1,
+          416.85,
+          456.66,
+          411.16
+        ]
+      },
+      "serial_ms": 721.6949999999999,
+      "parallel_ms": 436.755
+    },
+    {
+      "run": 18,
+      "route": "standard",
+      "commands_matched": 4,
+      "first_pixel_matched": true,
+      "first_accepted": true,
+      "timings_ms": {
+        "serial": [
+          797.13,
+          396.31,
+          413.85,
+          521.49
+        ],
+        "parallel": [
+          299.21,
+          230.04,
+          211.23,
+          308.08
+        ]
+      },
+      "serial_ms": 467.67,
+      "parallel_ms": 264.625
+    },
+    {
+      "run": 19,
+      "route": "one_row",
+      "commands_matched": 4,
+      "first_pixel_matched": true,
+      "first_accepted": true,
+      "timings_ms": {
+        "serial": [
+          951.03,
+          602.32,
+          662.6,
+          821.98
+        ],
+        "parallel": [
+          436.44,
+          451.56,
+          386.67,
+          371.23
+        ]
+      },
+      "serial_ms": 742.29,
+      "parallel_ms": 411.555
+    },
+    {
+      "run": 20,
+      "route": "fallback",
+      "commands_matched": 4,
+      "first_pixel_matched": true,
+      "first_accepted": true,
+      "timings_ms": {
+        "serial": [
+          1178.37,
+          1077.07,
+          1089.58,
+          1216.15
+        ],
+        "parallel": [
+          453.13,
+          430.06,
+          436.94,
+          467.93
+        ]
+      },
+      "serial_ms": 1133.975,
+      "parallel_ms": 445.03499999999997
+    }
+  ]
+}

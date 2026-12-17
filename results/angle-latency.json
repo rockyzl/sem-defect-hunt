@@ -1,0 +1,14 @@
+{
+  "scope": "Q9 client elapsed time across 8 practice samples, through first feedback. Request time includes server and network, may overlap other work. Medians are not additive.",
+  "median_requests": 88.0,
+  "by_type_median_s": {
+    "state": 11.97,
+    "controls": 15.64,
+    "wait": 23.51,
+    "image": 14.65,
+    "submit": 0.56,
+    "other": 3.19
+  },
+  "median_total_request_s": 70.2,
+  "median_client_s": 92.99
+}
