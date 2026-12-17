@@ -27,23 +27,23 @@ STABILITY_START = {8: 12, 9: 17}
 ACCURACY = "SEM_Accuracy_Evidence.zip"
 ACCURACY_RANGES = {8: range(17, 21), 9: range(22, 30)}
 ANGLE = "SEM_Angle_Evidence.zip"
-STABILITY_METHODS = {"automatic": "程序独立定位与双倍率复核",
-                     "interactive angle selection": "同柱双探测器与交互选角",
-                     "interactive recovery": "程序暂停后交互复核"}
+STABILITY_METHODS = {"automatic": "Automatic localization and verification at two magnifications",
+                     "interactive angle selection": "Two detectors on the same pillar with interactive angle selection",
+                     "interactive recovery": "Interactive review after a software hold"}
 # Only trusted labels may enter the public summary, HTML and CSV.
 STABILITY_NOTES = {
-    "confirmed": "两档倍率下定位一致。",
-    "paired": "对照同一根柱的两种探测器图像。",
-    "edge_disagreement": "边缘定义有分歧，需复核柱顶与柱脚。",
-    "signal_review": "弱信号需复核候选区域。",
-    "reacquired": "首答前重新采图。",
-    "uncertain": "证据不足，保留不确定性。",
-    "recovered": "采用交互复核流程。",
+    "confirmed": "The two magnifications agreed on the location.",
+    "paired": "The two detectors were compared on the same pillar.",
+    "edge_disagreement": "Edge definitions disagreed. The pillar top and base needed review.",
+    "signal_review": "The weak signal required a closer look at the candidate region.",
+    "reacquired": "New images were acquired before the first answer.",
+    "uncertain": "The evidence was insufficient for a firm decision.",
+    "recovered": "An interactive review was used.",
 }
-METHODS = {2: "双视野筛选与低剂量径向测量", 3: "焊盘候选与裂纹弧长中点",
-           4: "三视野 M4 断口与双倍率复核", 5: "M3 条带亮斑与双探测器接触检查",
-           6: "刻蚀区四边与方块中心", 7: "薄膜四边与边长均值",
-           8: "双梳区定位与两档 ETD 复核", 9: "同柱双探测器与交互选边"}
+METHODS = {2: "Two-field screening and low-dose radial measurement", 3: "Pad candidates and midpoint along the crack",
+           4: "Three M4 survey views and a check at two magnifications", 5: "Bright spot in the M3 strip and contact checks with two detectors",
+           6: "Four-edge fit and center of the etched square", 7: "Four-edge fit and mean side length of the film",
+           8: "Two comb regions and ETD checks at two magnifications", 9: "Two detectors on the same pillar with interactive edge selection"}
 
 
 def _check(test, message):
@@ -83,9 +83,9 @@ def _q1(root):
         n = r["run"]
         answers = [_attempt(a["correct"], a["feedback"], a["elapsed_s"],
                             r["frames"].index(a["frame"])) for a in r["attempts"]]
-        method = "交互调试" if n == 1 else ("程序提名与交互复核" if n <= 3 else "单视野自动定位")
+        method = "Interactive debugging" if n == 1 else ("Software candidates with interactive review" if n <= 3 else "Automatic localization in one field")
         yield _row(1, n, method, len(r["frames"]), answers, name,
-                   "中途重连，累计耗时为近似值。" if n == 1 else "")
+                   "Reconnected mid-run. The reported total time is approximate." if n == 1 else "")
 
     name = "SEM_particle_48_evidence.zip"
     with ZipFile(root / name) as z:
@@ -95,16 +95,16 @@ def _q1(root):
         count = len(r["source_files"])
         answers, note = [], ""
         if n <= 42:
-            method = "单视野自动定位" if n <= 18 else (
-                "双视野自动定位" if n <= 30 else "双视野定位与提交前复核")
+            method = "Automatic localization in one field" if n <= 18 else (
+                "Automatic localization in two fields" if n <= 30 else "Two-field localization with review before submission")
             m = r["metrics"]
             _check(m["trial"] == n and m["frames"] == count, "Mismatched particle run")
             if m["submitted"]:
                 answers.append(_attempt(m["correct"], m["outcome"], m["client_s"], count - 1))
             else:
-                note = "候选不唯一或缺失，未提交。"
+                note = "No unique candidate was available. No answer was submitted."
         else:
-            method = "开局单帧盲答与程序补答"
+            method = "Blind first-frame estimate with a software retry"
             answers = [_attempt(r["first"], r["model_reason"], r["times_s"]["model"], 0),
                        _attempt(r["second"], "correct", r["times_s"]["program"], count - 1)]
         yield _row(1, n, method, count, answers, name, note)
@@ -113,7 +113,7 @@ def _q1(root):
     for r in json.loads((RESULTS / name).read_text(encoding="utf-8"))["live_model"]:
         _check(r["submissions"] == 1 and r["passed"], "Unexpected live model verdict")
         answer = _attempt(r["passed"], "correct", r["client_seconds"], r["frames"] - 1)
-        yield _row(1, r["n"], "视觉模型逐帧操作", r["frames"], [answer], name)
+        yield _row(1, r["n"], "Frame-by-frame operation by a vision model", r["frames"], [answer], name)
 
 
 def _batch(path, name, method, *, initial=False):
@@ -175,10 +175,10 @@ def build(directory):
     root = Path(directory)
     rows = list(_q1(root))
     for name, method in [
-        ("SEM_Practice_Evidence.zip", "初次探索与交互测量"),
-        ("SEM_First_Try_Evidence.zip", "四题复测与交互复核"),
-        ("SEM_Five_Task_Evidence.zip", "五题复测与数值测量"),
-        ("SEM_Paired_Evidence.zip", {2: "双探测器径向测径", 9: "双探测器配对与交互选边"}),
+        ("SEM_Practice_Evidence.zip", "Initial exploration and interactive measurement"),
+        ("SEM_First_Try_Evidence.zip", "Four-task repeat with interactive review"),
+        ("SEM_Five_Task_Evidence.zip", "Five-task repeat with numerical measurements"),
+        ("SEM_Paired_Evidence.zip", {2: "Radial diameter measurement with two detectors", 9: "Paired detectors and interactive edge selection"}),
     ]:
         rows.extend(_batch(root / name, name, method, initial=name == "SEM_Practice_Evidence.zip"))
     _check(len(rows) == 98, "Incomplete baseline")
@@ -188,16 +188,16 @@ def build(directory):
 def append_validation(rows, path):
     """Return a new list including a batch in SEM_Paired_Evidence format."""
     new = list(_batch(Path(path), VALIDATION, METHODS))
-    notes = {(8,6): "低倍图上只有一行两像素。程序没有找到候选，复查行残差，放大两次后确认。",
-             (8,7): "梳齿区较窄，固定裁剪漏检。分左右区查看行残差，双倍率复核位置和间隙。",
-             (9,11): "三根柱的两种探测器读数很接近，首答仍偏低。上调估计后第二答通过。",
-             (9,12): "双峰不清楚，按外沿和整段亮带宽度综合判断。",
-             (9,13): "外缘有歧义，改焦后在两根柱上各复拍一对图，再判断倾角。"}
+    notes = {(8,6): "Only two pixels in one row stood out at low magnification. After the software missed the candidate, a review of row residuals and two zoom levels confirmed it.",
+             (8,7): "A fixed crop missed the narrow comb region. Row residuals were checked separately on the left and right. Two magnifications confirmed the position and clearance.",
+             (9,11): "The first estimate was low despite agreement between both detectors on three pillars. A higher estimate passed on the second attempt.",
+             (9,12): "The two peaks were unclear. The estimate used the outer edge and the full width of the bright band.",
+             (9,13): "The outer edge was ambiguous. After refocusing, two pillars were each imaged with both detectors before the angle was chosen."}
     for row in new:
         key=(row["q"],row["run"])
         row["note"] = notes.get(key, "")
         if key in {(8,6),(8,7)}:
-            row["method"]="交互筛查两像素信号与双倍率复拍"
+            row["method"]="Interactive review of a two-pixel signal and two zoom levels"
     return _ordered([*rows, *new])
 
 
@@ -208,18 +208,18 @@ def append_followup(rows, path):
                 for run in range(start, start + 3)}
     _check(len(new) == len(expected) and {(r["q"], r["run"]) for r in new} == expected,
            "Expected three new follow-up specimens each for Q4, Q5, Q8 and Q9")
-    notes = {(8,11): "总览竖条高约 190 px，原筛选上限 180 px。提交前调整筛选，双倍率复核中心相差 0.006 µm。该轮属于开发样品。",
-             (9,14): "ETD 接触边缘证据不足。复核 InLens 三柱和径向梯度后选值。",
-             (9,15): "两通道落沿与接触边界分开评估，复核外侧边缘后选值。",
-             (9,16): "两通道均有双峰。警惕共用同一条偏内的边，复核接触宽度后选值。"}
+    notes = {(8,11): "Survey bars were about 190 px tall, above the original 180 px limit. The filter was adjusted before the answer. Centers at two magnifications differed by 0.006 µm. This was a development sample.",
+             (9,14): "ETD gave weak evidence for the contact edge. The choice followed a review of InLens views of three pillars and the radial gradients.",
+             (9,15): "Intensity drops and contact boundaries were evaluated separately on both detectors. The choice followed a review of the outer edges.",
+             (9,16): "Both channels showed two peaks. The same inner edge could bias both readings, so the contact width was checked before selecting a value."}
     for row in new:
         key=(row["q"], row["run"])
         if row["q"]==5:
-            row["note"]="程序拟合颗粒边缘，目检复核 M3 层和相邻导线两侧接触。"
+            row["note"]="Software fitted the particle edge. Visual review confirmed the M3 layer and contact with both neighboring traces."
         if key in notes:
             row["note"]=notes[key]
         if key==(8,11):
-            row["method"]="现场调整竖条筛选后双倍率复核"
+            row["method"]="Bar filter adjusted during the run, followed by two zoom levels"
     return _ordered([*rows, *new])
 
 

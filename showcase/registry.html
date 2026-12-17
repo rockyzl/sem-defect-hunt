@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<title>SEM 九题练习记录 · SciencesLoop</title>
+<title>SEM practice log · SciencesLoop</title>
 <style>
 :root{--ink:#122f3d;--muted:#496475;--line:#d9e3e5;--teal:#006e5a;--light:#eff4f5;--mist:#f5f8f9;--mint:#59e3c0}
-*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:15px/1.45 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{margin:0;background:var(--light);color:var(--ink);font:15px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
 a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit;min-width:0;max-width:100%;border:1px solid #bdccd1;border-radius:7px;background:white;padding:7px 10px}button,select{cursor:pointer}button:hover{background:#e8f5f1}button:disabled{opacity:.55;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d58025;outline-offset:2px}
 [hidden]{display:none!important}p,h1,h2,ol{margin:0}header{color:white;background:#0d2734}
 main,.mast{width:min(1180px,95%);margin:auto}.mast,.lead,.bar,.filters,.legend,.metrics,.brand,.recent,.rate,.planText{display:flex;align-items:center}
@@ -34,12 +34,12 @@ tfoot td,tfoot th{background:#e8f0f2;font-weight:650;padding-block:10px}tfoot .r
 .filters{gap:8px;flex-wrap:wrap;padding:12px;background:var(--mist);border-radius:12px 12px 0 0;border-bottom:1px solid var(--line);color:var(--ink)}
 .filters input{flex:1;min-width:125px}#save{background:var(--teal);border-color:var(--teal);color:white;font-weight:600}#save:hover{background:#025747}
 .filters select,.filters input,.filters button{height:40px;padding-block:2px}
-.filters select{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;line-height:normal}
+.filters select{font-family:inherit;line-height:normal}
 #match{padding:10px 17px;color:var(--teal);font-weight:600}
 article{display:grid;grid-template-columns:145px minmax(170px,1fr) 108px minmax(326px,1.45fr);align-items:center;gap:10px;border-top:1px solid var(--line);padding:12px 17px;font-size:14px;break-inside:avoid}
 article:hover{background:#fbfdfd}article small{display:block;color:var(--muted);margin-top:4px;font-size:12px}
 .run span{font-weight:550}.badge{padding:5px 9px;justify-self:start;white-space:nowrap}
-ol{list-style:none;padding:0}li{display:grid;grid-template-columns:40px minmax(110px,1fr) 55px 85px;gap:4px;align-items:center;padding:2px 0}
+ol{list-style:none;padding:0}li{display:grid;grid-template-columns:40px minmax(110px,1fr) 74px 80px;gap:4px;align-items:center;padding:2px 0}
 li span,li time{color:var(--muted);font-size:13px}li time{text-align:right}.failed strong{color:#a33335}.passed strong{color:var(--teal)}.empty{display:block;color:var(--muted)}.verdicts p{margin-top:4px}
 footer{padding:16px 0 25px;display:flex;gap:16px;justify-content:space-between}footer a{white-space:nowrap}
 @media(max-width:920px){
@@ -62,7 +62,7 @@ i{width:17px;height:20px;font-size:11px;border-radius:4px}.recent{gap:2px}
 .filters select,.filters button{height:40px;font-size:14px;padding:6px}.filters select:first-child{grid-column:1/-1}
 article{grid-template-columns:auto 1fr auto;padding:11px 9px;gap:8px;font-size:13px}.badge{padding:4px 5px;font-size:11px}
 .run small,.method small{font-size:11px}.method{font-size:12px}.run strong{white-space:nowrap}
-li{grid-template-columns:32px 1fr 45px 70px}li span,li time{font-size:12px}#match{padding:10px}
+li{grid-template-columns:36px 1fr 61px 58px}li span,li time{font-size:12px}#match{padding:10px}
 }
 @media(max-width:510px){
 table tr>:nth-child(5),table tr>:nth-child(6),table tr>:nth-child(7){display:none}
@@ -78,7 +78,13 @@ table tr>:nth-child(8){display:none}
 .plan small{font-size:9px}tbody a{display:block}tbody small{display:block}table th,table td{padding-inline:1px}tbody a span{max-width:6em}
 i{width:15px}.metrics span{padding-left:6px}.mast>span{font-size:10px}.legend{font-size:10px}
 }
-@media print{.filters,.bar a,footer a{display:none}body{background:#fff}main{width:100%}article{grid-template-columns:105px 1fr 85px minmax(300px,1.7fr);font-size:12px}}
+.table-wrap{overflow-x:auto}.table-wrap table{min-width:890px}
+.planText{flex-wrap:wrap}.planText p{flex:1 1 176px}.legend{flex-wrap:wrap}
+@media(max-width:1000px){.filters{flex-wrap:wrap}.filters select{max-width:100%}.run,.method{overflow-wrap:anywhere}}
+@media(max-width:840px){.table-wrap table{min-width:668px}.bar{align-items:flex-start}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:510px){.table-wrap table{min-width:420px}article{grid-template-columns:1fr auto}.method{grid-column:1/-1;grid-row:2}.badge{grid-row:1;grid-column:2}.run{grid-column:1}.metrics{flex-wrap:wrap}.planText p{flex-basis:100%}}
+@media(max-width:380px){.table-wrap table{min-width:345px}}
+@media print{.table-wrap{overflow:visible}.table-wrap table{min-width:0}.filters,.bar a,footer a{display:none}body{background:#fff}main{width:100%}article{grid-template-columns:105px 1fr 85px minmax(300px,1.7fr);font-size:12px}}
 </style>
 </head>
 <body id="top">
@@ -87,43 +93,43 @@ i{width:15px}.metrics span{padding-left:6px}.mast>span{font-size:10px}.legend{fo
 <span>3.2 · SEM Defect Hunt</span>
 </div></header>
 <main>
-<div class="lead"><div><h1>SEM 九题练习记录</h1><p>官方模拟器 · 练习不计分 · 点击题目查看逐轮反馈</p></div>
-<div class="metrics"><span><b>@@TOTAL@@</b>启动轮数</span><span><b>@@ANSWERS@@</b>提交次数</span><span><b>@@FRAMES@@</b>采集帧数</span><span><b>@@SKIP@@</b>未提交轮数</span></div></div>
-<section class="panel" aria-label="九题进度">
+<div class="lead"><div><h1>SEM practice log</h1><p>Official simulator · Unscored sessions · Select a task to inspect individual runs.</p></div>
+<div class="metrics"><span><b>@@TOTAL@@</b>Runs</span><span><b>@@ANSWERS@@</b>Answers</span><span><b>@@FRAMES@@</b>Frames</span><span><b>@@SKIP@@</b>No answer</span></div></div>
+<section class="panel" aria-label="Nine-task overview"><div class="table-wrap" role="region" aria-label="Practice results by task" tabindex="0">
 <table aria-describedby="rule">
-<thead><tr><th scope="col">题目</th><th scope="col">轮数</th><th scope="col">首答<span>通过数 / 率</span></th><th scope="col">最终<span>通过数 / 率</span></th><th scope="col">最近 3 轮<span>旧 → 新</span></th><th class="plan" scope="col">验证批<span>首答</span></th><th class="plan" scope="col">复测批<span>首答</span></th><th class="plan" scope="col">稳定性<span>首答</span></th><th class="plan" scope="col">准确率<span>首答</span></th><th class="plan" scope="col">倾角批<span>首答</span></th></tr></thead>
+<thead><tr><th scope="col">Task</th><th scope="col">Runs</th><th scope="col">First try<span>Count / rate</span></th><th scope="col">Solved<span>Count / rate</span></th><th scope="col">Last 3<span>Old → new</span></th><th class="plan" scope="col">Validation<span>First try</span></th><th class="plan" scope="col">Repeat<span>First try</span></th><th class="plan" scope="col">Stability<span>First try</span></th><th class="plan" scope="col">Accuracy<span>First try</span></th><th class="plan" scope="col">Taper<span>First try</span></th></tr></thead>
 <tbody id="overview">@@LINES@@</tbody>
-<tfoot><tr><th scope="row">合计</th><td>@@TOTAL@@</td>@@FIRST@@@@FINAL@@<td>—</td>@@BATCH_TOTALS@@</tr></tfoot>
-</table>
-<div class="legend"><span><i class="ok">首</i>首答通过</span><span><i class="retry">补</i>补答通过</span><span><i class="miss">错</i>已答未过</span><span><i class="skip">–</i>未提交</span>
-<p id="rule">通过率按全部启动轮数计算，含未提交。最终通过含 @@RETRY@@ 轮补答通过。</p></div>
+<tfoot><tr><th scope="row">Total</th><td>@@TOTAL@@</td>@@FIRST@@@@FINAL@@<td>—</td>@@BATCH_TOTALS@@</tr></tfoot>
+</table></div>
+<div class="legend"><span><i class="ok">1</i>First try</span><span><i class="retry">R</i>After retry</span><span><i class="miss">×</i>Missed</span><span><i class="skip">–</i>No answer</span>
+<p id="rule">Rates include all started runs, even those without an answer. The solved count includes @@RETRY@@ runs that passed after a retry.</p></div>
 </section>
-<div class="planText"><p><strong>验证批 · Q2 至 Q9</strong>　@@VALIDATION@@。</p>
-<p><strong>复测批 · Q4、Q5、Q8、Q9</strong>　@@FOLLOWUP@@。</p>
-<p><strong>稳定性批 · Q8、Q9</strong>　@@STABILITY@@。</p>
-<p><strong>准确率批 · Q8、Q9</strong>　@@ACCURACY@@。</p>
-<p><strong>倾角批 · Q9</strong>　@@ANGLE@@。</p></div>
+<div class="planText"><p><strong>Validation · Q2–Q9</strong> @@VALIDATION@@.</p>
+<p><strong>Repeat · Q4, Q5, Q8, Q9</strong> @@FOLLOWUP@@.</p>
+<p><strong>Stability · Q8 and Q9</strong> @@STABILITY@@.</p>
+<p><strong>Accuracy · Q8 and Q9</strong> @@ACCURACY@@.</p>
+<p><strong>Taper · Q9</strong> @@ANGLE@@.</p></div>
 <p class="comparison">@@ANGLE_DETAIL@@</p>
 <p class="comparison">@@ACCURACY_DETAIL@@</p>
 <p class="comparison">@@STABILITY_DETAIL@@</p>
-<p class="comparison">@@COMPARISON@@ 验证批和复测批每题各 3 轮。表中秒数为首答耗时中位数，含取图、交互和网络等待。</p>
+<p class="comparison">@@COMPARISON@@ Validation and repeat batches include three runs per task. Times are median seconds to the first verdict, including image capture, interaction and network delays.</p>
 <section id="details" tabindex="-1">
-<div class="bar"><div><h2 id="heading">逐轮记录</h2><p>同题按轮次倒序。耗时从启动累计到本次判定，帧号从 0 开始。Q1 双视野程序第 19–42 轮首答 24/24，逐帧视觉操作第 49–51 轮首答 3/3。</p></div><a href="#top">↑ 九题总览</a></div>
+<div class="bar"><div><h2 id="heading">Run history</h2><p>The newest runs for each task appear first. Times are cumulative from launch to each verdict. Frames start at zero. On Q1, the two-field method passed on the first try in 24/24 runs (19–42) and frame-by-frame visual operation in 3/3 runs (49–51).</p></div><a href="#top">↑ Overview</a></div>
 <div class="panel">
 <div class="filters" id="filters" hidden>
-<select id="question" aria-label="题目"><option value="">全部题目</option>@@QUESTIONS@@</select>
-<select id="result" aria-label="结果"><option value="">全部结果</option><option value="nonfirst">首答未通过（含未提交）</option>
-<option value="ok">首答通过</option><option value="retry">补答通过</option><option value="miss">已答未过</option><option value="skip">未提交</option></select>
-<select id="batch" aria-label="批次"><option value="">全部批次</option><option value="base">前 98 轮</option><option value="validation">验证批 · Q2 至 Q9</option><option value="followup">复测批 · 四题</option><option value="stability">稳定性批 · Q8、Q9</option><option value="accuracy">准确率批 · Q8、Q9</option><option value="angle">倾角批 · Q9 第 30–37 轮</option></select>
-<input type="search" id="search" placeholder="搜索方法、反馈或轮次" aria-label="搜索方法、反馈或轮次">
-<button id="clear">清除筛选</button><button id="save">导出 CSV</button>
+<select id="question" aria-label="Task"><option value="">All tasks</option>@@QUESTIONS@@</select>
+<select id="result" aria-label="Result"><option value="">All results</option><option value="nonfirst">No first-try pass</option>
+<option value="ok">First try</option><option value="retry">After retry</option><option value="miss">Missed</option><option value="skip">No answer</option></select>
+<select id="batch" aria-label="Batch"><option value="">All batches</option><option value="base">First 98 runs</option><option value="validation">Validation · Q2–Q9</option><option value="followup">Repeat · four tasks</option><option value="stability">Stability · Q8 and Q9</option><option value="accuracy">Accuracy · Q8 and Q9</option><option value="angle">Taper · Q9 runs 30–37</option></select>
+<input type="search" id="search" placeholder="Search method, verdict or run" aria-label="Search method, verdict or run">
+<button id="clear">Clear filters</button><button id="save">Export CSV</button>
 </div>
-<p id="match" role="status">共 @@TOTAL@@ 轮，已答未过 @@MISS@@ 轮，未提交 @@SKIP@@ 轮。</p>
-<noscript><p>当前预览器不支持交互。所有记录已列在下方，也可在浏览器中打开文件进行筛选和导出。</p></noscript>
+<p id="match" role="status">@@TOTAL@@ runs · @@MISS@@ missed · @@SKIP@@ with no answer</p>
+<noscript><p>All records appear below. Open this file in a browser with JavaScript enabled to filter and export.</p></noscript>
 <div id="items">@@DETAILS@@</div>
 </div>
 </section>
-<footer><span>仅统计同一操作员的练习。另一操作员仅采初始图的 9 轮和离线回放均未计入。练习通过表示符合容差，不能据此推算正式赛得分。</span><a href="#top">↑ 回到顶部</a></footer>
+<footer><span>This log covers one operator. It excludes nine initial-frame sessions by another operator and all offline replays. Passing means the answer fell within tolerance. Practice outcomes cannot predict a scored result.</span><a href="#top">↑ Back to top</a></footer>
 </main>
 <script type="application/json" id="exportData">@@CSV@@</script>
 <script>
@@ -150,10 +156,10 @@ function filter(){
     }
   });
   const n=visible.length;
-  el('heading').textContent=q.value ? q.selectedOptions[0].textContent+' · 逐轮记录' : '逐轮记录';
-  el('match').textContent=n ? '筛选结果 '+n+' 轮　首答通过 '+first+'　最终通过 '+solved+'　未提交 '+skips : '没有符合条件的轮次。请更换条件或清除筛选。';
+  el('heading').textContent=q.value ? q.selectedOptions[0].textContent+' · Run history' : 'Run history';
+  el('match').textContent=n ? 'Runs '+n+' · First try '+first+' · Solved '+solved+' · No answer '+skips : 'No matching runs. Change or clear the filters.';
   el('save').disabled=!n;
-  el('save').textContent='导出 CSV ('+n+')';
+  el('save').textContent='Export CSV ('+n+')';
   tableRows.forEach(row=>row.classList.toggle('chosen',row.dataset.q===q.value));
 }
 function reset(value=''){

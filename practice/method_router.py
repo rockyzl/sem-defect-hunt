@@ -39,70 +39,70 @@ def _route(q, step, a, state, *, roi, overview, site, history):
     if q in (1,2) and step == 'survey' and det == 'bse':
         peaks = wide_particle.isolated(a, state)
         return choice('wide_particle.isolated', 'compare_views' if peaks else 'rescan',
-                      '两幅总览去重后再放大，避免只选单帧最亮点。', peaks[:3])
+                      "Merge detections across both survey views before zooming in. A single bright spot can mislead.", peaks[:3])
     if q == 1 and det == 'bse' and r['mag'] in (550,900):
         v = localize.analyze(a, state)
         return choice('localize.analyze', 'zoom' if 'move' in v else 'review',
-                      '核对两档亮度阈值的中心及像素跨度。', v)
+                      "Check the center and pixel span at both brightness thresholds.", v)
     if q == 2 and step == 'detail' and r['mag'] >= 1000 and det in ('bse','etd'):
         try:
             v = particle_size.measure(a, pitch)
         except ValueError:
             if det == 'etd':
                 return choice('particle_size.radial_check', 'pair_bse',
-                              '轮廓不完整。先取同一位置的 BSE 圆心，再复核 ETD 剖面。')
+                              "The outline is incomplete. Estimate the circle center from BSE at this location, then recheck the ETD profile.")
             raise
         return choice('particle_size.measure', 'rescan' if v['review'] else 'review',
-                      '按标尺比较两种探测器下的外沿，再复核等效直径。',v)
+                      "Compare the outer edge at a calibrated scale on both detectors and check the equivalent diameter.",v)
     if q == 3 and det == 'bse':
         peaks = pad_crack.candidates(a,pitch)
         if not peaks:
-            return choice('pad_crack.candidates', 'rescan', '分组扫描焊盘，低倍漏检时尝试 440×。')
+            return choice('pad_crack.candidates', 'rescan', "Scan the pads in groups. Try 440× if the low-magnification search fails.")
         return choice('pad_crack.candidates', 'review' if step == 'detail' and len(peaks)==1 else 'zoom',
-                      '高倍查看两个端点，排除边框和引线，再量弧长中点。', peaks)
+                      "Inspect both endpoints at high magnification. Exclude the border and leads before measuring the arc midpoint.", peaks)
     if q in (4,5,8):
         if step == 'detail':
             return choice('submit_guard.assess', 'annotate',
-                          '需确认层号、清晰度、结构关系和另一次中心读数。当前帧不能单独授权提交。')
+                          "Confirm the layer, sharpness, geometry and a second center reading. This frame alone cannot authorize a submission.")
         if roi is None or step != 'survey' or det != 'bse':
-            return choice('region', 'select_roi', '先选中相应层或梳齿内部的条带，并提供搜索倍率的 BSE 图。')
+            return choice('region', 'select_roi', "Select a strip inside the target layer or comb and provide a BSE image at search magnification.")
         if q == 4:
             peaks = wire_gap.candidates(a, pitch, bounds_px=roi)
             return choice('wire_gap.candidates','zoom' if peaks else 'rescan',
-                          '放大并核对缺口是否横跨整条导线。',peaks)
+                          "Zoom in to confirm that the gap crosses the full width of the trace.",peaks)
         v = strip_particle.rank(a, 'm3' if q==5 else 'comb',bounds_px=roi)
         if q == 5 and v['status'] != 'strong':
             peaks = strip_particle.survey_spots(a,bounds_px=roi)
             return choice('strip_particle.survey_spots','zoom' if peaks else 'rescan',
-                          '放宽搜索到多行亮斑，放大后确认同时接触两根线。',peaks)
+                          "Search additional rows of bright spots. Zoom in to confirm contact with both wires.",peaks)
         return choice('strip_particle.rank','zoom' if v['status']=='strong' else 'rescan',
-                      '检查两侧是否接触。桥接颗粒与间隙颗粒的判据不同。', v)
+                      "Check both contacts. A bridge must touch both traces. A particle in the comb gap has a different test.", v)
     if q in (6,7) and det == 'bse':
         if step == 'survey':
             v = lens_square.survey(a,state,q)
             return choice('lens_square.survey','zoom' if v['status']=='zoom' else 'rescan',
-                          '只看超透镜内部，确认方块相对背景的明暗。',v)
+                          "Stay inside the metalens and compare the brightness of the square with its surroundings.",v)
         if not overview or overview.get('q') != q:
-            return choice('lens_square.survey','need_overview','先提供同一样品、同一题的总览检测结果。')
+            return choice('lens_square.survey','need_overview',"Provide survey detections from the same specimen and task first.")
         v = lens_square.measure(a,state,overview)
         return choice('lens_square.measure','review' if v['status']=='review' else 'rescan',
-                      '分段验证四条边。第 6 题取中心，第 7 题取两组对边间距的均值。',v)
+                      "Check all four edges in segments. Use the center for Q6 and the mean separation of both pairs of opposite edges for Q7.",v)
     if q == 9:
         if step == 'overview':
-            return choice('test_array','select_roi','找到超透镜旁的测试阵列，避开主透镜。')
+            return choice('test_array','select_roi',"Find the test array beside the metalens and keep the main lens out of the measurement.")
         if det not in ('inlens','etd'):
-            return choice('test_array','rescan','用正视 InLens 或 ETD 图检查边缘。')
+            return choice('test_array','rescan',"Check the edges in a normal-incidence InLens or ETD image.")
         if step == 'array':
             v = taper.estimate(a,pitch)
             return choice('taper.estimate','compare_views' if v['ready'] else 'zoom',
-                          '在另一位置复测，外缘模糊时采集单柱高倍图。',v)
+                          "Repeat at a second location. If the outer edge is blurred, acquire a high-magnification view of a single pillar.",v)
         if site is None:
-            return choice('angle_policy.observe','identify_site','提供物理柱号，以免把重复拍摄当成独立柱子。')
+            return choice('angle_policy.observe','identify_site',"Supply a physical pillar ID so repeat scans count as one pillar.")
         obs = angle_policy.observe(a,pitch,site)
         v = angle_policy.resolve([*history,obs])
         return choice('angle_policy.resolve','review' if v['angle_rad'] else 'rescan',
-                      '同时比较双峰和外缘。多柱一致仍可能共同低估，尤其留意宽亮带。',dict(current=obs,decision=v))
-    return choice('overview','rescan','当前成像条件不适合该方法，回到已校准的搜索视野。')
+                      "Compare both peaks and the outer edge. Several pillars can share the same downward bias, especially with a broad bright band.",dict(current=obs,decision=v))
+    return choice('overview','rescan',"Return to the calibrated survey view. This method needs different imaging conditions.")
 
 
 def route(question, image, state, *, roi=None, overview=None, site=None, history=(),
@@ -117,7 +117,7 @@ def route(question, image, state, *, roi=None, overview=None, site=None, history
     result.update(family=FAMILIES[q], output=OUTPUTS.get(q,'stage_xy_m'),
                   trap=card['trap'], check=card['check'])
     if intent['reason'] == 'description' and q in (6,7) and isinstance(question,str):
-        if any(term in question.casefold() for term in ('有没有膜','是否有膜','不确定','没弄清','not sure','unsure')):
+        if any(term in question.casefold() for term in ('uncertain', 'not sure', 'unsure', 'do not know')):
             return dict(intent=dict(q=None,reason='uncertain_film',candidates=[6,7]),
                         action='clarify',submit=False)
     if calibration:
@@ -128,7 +128,7 @@ def route(question, image, state, *, roi=None, overview=None, site=None, history
         mag,pitch,det = r['mag'],r['pixel'],c['detector']
         if r.get('charging') is True:
             return dict(result,action='rescan',method='charging_check',
-                        hint='当前读数提示充电。保留另一探测器的干净帧，减小剂量后复拍，暂不使用此帧测量。')
+                        hint="The readout indicates charging. Keep the clean frame from the other detector, lower the dose and rescan. Exclude this frame from measurement.")
         if (det not in ('bse','etd','inlens','lvd')
                 or any(not math.isfinite(c[k]) or abs(c[k]) > .0006 for k in ('stageX','stageY'))
                 or any(not math.isfinite(r['stage'][k]) or abs(r['stage'][k]) > .0006 for k in ('x','y'))
@@ -155,7 +155,7 @@ def route(question, image, state, *, roi=None, overview=None, site=None, history
             raise ValueError('Supply original run or image SHA-256 to suppress self-matches')
         result['examples'] = index.related(q,a,det,mag,exclude_run=exclude_run,digest=digest)
     result['prompt'] = ' '.join((card['question'], result['hint'],card['trap'],card['check'],
-                                 '先指出当前帧支持和反对这个判断的证据。缺少证据时给出下一次观察，不复制历史答案。'))
+                                 "Describe the evidence for and against the current decision in this frame. If evidence is insufficient, request the next observation. Never copy historical answers."))
     return result
 
 

@@ -44,14 +44,14 @@ def plan(folder, ts, *, cache=None):
     corner = [t for t in ts if t['mag'] == 630 and abs(t['xy'][0]+600) < 1
               and abs(t['tilt']-30) < .1]
     if not survey and not corner:
-        return dict(scans=SURVEY, reason='三张 630× 覆盖 M4 导线，第四张测高度。每张之后由外层读取一次对中面板。')
+        return dict(scans=SURVEY, reason='Cover the M4 traces with three 630× views and use a fourth to measure height. Read the alignment panel after each scan.')
     if len(survey) < 3:
         if (not corner and ts[-1] == survey[-1] and
                 [round(t['xy'][1]) for t in survey] == [-82, 50][:len(survey)]):
-            return dict(scans=SURVEY[len(survey):], reason='继续覆盖导线并拍倾斜角点，每张后读取对中面板。')
-        return dict(hold='总览未完整覆盖，请确认三张 630× 视场及校准顺序。')
+            return dict(scans=SURVEY[len(survey):], reason='Finish covering the traces and image the tilted corner. Read the alignment panel after each scan.')
+        return dict(hold='Survey coverage is incomplete. Check the three 630× fields and the calibration order.')
     if not corner and ts[-1] == survey[-1]:
-        return dict(scans=SURVEY[3:], reason='补倾斜角点并读取对中面板。')
+        return dict(scans=SURVEY[3:], reason='Image the tilted corner and read the alignment panel.')
 
     if __package__:
         from .score4 import candidates
@@ -63,7 +63,7 @@ def plan(folder, ts, *, cache=None):
         groups = cache.survey_candidates(survey)
     peaks = sorted((p for group in groups for p in group), key=lambda p:-p[3])
     if not peaks:
-        return dict(hold='没有找到可靠的竖直导线，请检查总览和曝光。')
+        return dict(hold='No reliable vertical trace was found. Check the survey and exposure.')
     detail = [t for t in ts if t['mag'] >= 3000 and abs(t['xy'][0]+468) < 35
               and abs(t['tilt']) < .01]
     if detail:
@@ -72,7 +72,7 @@ def plan(folder, ts, *, cache=None):
     sweep = [t for t in ts if t['mag'] == 6100 and abs(t['xy'][0]+600) < 1
              and abs(t['tilt']) < .01]
     if len(sweep) < 5:
-        return dict(hold=f'待外层完成 6100× 角点消像散标定。候选 (帧,x,y,z) {peaks[:3]}')
+        return dict(hold=f'Wait for the controller to correct astigmatism at the 6100× corner. Candidates (frame, x, y, z) {peaks[:3]}')
     sys.path.insert(0, str(BASE.parent))
     from corner_optics import estimate_stig
     s = estimate_stig([read_image(folder,t) for t in sweep[-5:]] if cache is None
@@ -81,7 +81,7 @@ def plan(folder, ts, *, cache=None):
     scan = dict(frame=f, pixel=[x,y], mag=5000, detector='etd', spot=1,
                 dwell_us=2, contrast=34, brightness=-6, hv=2000, tilt_deg=0,
                 focus_mm=sweep[-1]['focus'], stigX=s['stigX'], stigY=s['stigY'])
-    return dict(scans=[scan], reason=f'复拍最强局部暗缝。候选 (帧,x,y,z) {peaks[:3]}。')
+    return dict(scans=[scan], reason=f'Rescan the strongest local dark gap. Candidates (frame, x, y, z) {peaks[:3]}.')
 
 
 def gaps(folder, t):
@@ -122,16 +122,16 @@ def find_gaps(a, t):
 def verify(folder, ts, detail, peaks, *, cache=None):
     cur = detail[-1]
     if ts[-1] != cur:
-        return dict(hold='最近一张图不是断口复拍，请核对当前帧。')
+        return dict(hold='Check the frame sequence. The latest image is missing the expected break rescan.')
     found = gaps(folder, cur) if cache is None else cache.wire_gaps(cur)
     if len(found) != 1:
-        return dict(hold=f'当前帧未能唯一识别整线断口 {found}，请目检并对照候选 (帧,x,y,z) {peaks[:4]}。')
+        return dict(hold=f'A full-width break is ambiguous in this frame {found}. Inspect the candidates (frame, x, y, z) {peaks[:4]}.')
     xy = found[0]
     if cur['mag'] == 5000:
         return dict(scans=[dict(mag=4550)],
-                    reason=f'当前图断口中心 {xy}。保持载台位置，改变倍率独立确认。')
+                    reason=f'The break center is {xy}. Keep the stage fixed and verify at a different magnification.')
     if len(detail) < 2 or detail[-2]['xy'] != cur['xy']:
-        return dict(hold=f'当前图断口中心 {xy}，缺少同载台位置的另一倍率图。')
+        return dict(hold=f'The break center is {xy}. A second magnification at this stage position is missing.')
     prev = detail[-2]
     other = gaps(folder,prev) if cache is None else cache.wire_gaps(prev)
     def offset(p,t):
@@ -139,8 +139,8 @@ def verify(folder, ts, detail, peaks, *, cache=None):
     from math import dist
     if (prev['mag'] == cur['mag'] or len(other) != 1 or
             dist(offset(other[0],prev),offset(xy,cur)) > .25):
-        return dict(hold=f'双倍率断口未能相互印证，两帧像素中心 {other} 和 {xy}。')
-    return dict(pixel=xy, reason='两张不同倍率的图均显示整线暗缝，上下有连续亮线，位置偏差小于 0.25 µm。')
+        return dict(hold=f'The two magnifications disagree on the break. The pixel centers are {other} and {xy}.')
+    return dict(pixel=xy, reason='Both magnifications show a full-width dark gap with continuous bright tracks above and below. The positions agree within 0.25 µm.')
 
 
 if __name__ == '__main__':

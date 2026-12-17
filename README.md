@@ -4,6 +4,8 @@
 
 A single decision layer handles nine tasks on a virtual scanning electron microscope. Before acquisition, the official task description establishes what quantity to report. The current frame and instrument readouts determine what to inspect next. A visual operator or model supplies observations about the material, geometric relationships and image quality. Numerical routines convert evidence into candidate stage coordinates, lengths in metres or an angle in radians.
 
+This English edition of v4 accepts English questions, task numbers and official challenge identifiers. It asks for clarification when a description leaves the presence of film uncertain. The translated practice log preserves all 164 historical runs. The language examples and holdout questions are regression checks for the task router. They do not measure microscope performance.
+
 ## Quick start
 
 Use Python 3.12 with the packages in requirements.txt. From the extracted directory run
@@ -28,7 +30,7 @@ The demo uses a synthetic disk with a known diameter of 4.961 µm. The agent req
 All nine tasks are covered. The full history contains 164 official virtual SEM
 practice sessions, with 134/164 first submissions accepted and 150/164 eventually solved.
 This includes exploration, changed methods, interactive decisions, and sessions
-with no submission. It is a history of practice, not a frozen autonomous benchmark.
+with no submission. The methods evolved during practice, so these results cannot establish autonomous performance for a single fixed version.
 Only a tolerance verdict is available. No exact answer key is provided.
 
 The latest eight Q9 samples (runs 30 through 37) had 8/8 first submissions accepted and 8/8 eventually solved.

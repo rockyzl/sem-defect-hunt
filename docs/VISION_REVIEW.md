@@ -1,23 +1,23 @@
-# SEM 视觉复核接口
+# Optional visual review for SEM practice
 
-让模型看局部图，检验它能否发现现有算法容易漏掉的结构。Q4 查整线断裂，Q5 查两侧接触，Q8 排除梳齿端点。Q9 只问柱顶和柱脚能否分清。模型不能从同一张图独立验证侧壁角度。
+Use image crops to check whether a vision model can flag structures that the local method misses. Look for a break across the entire track on Q4, contact with both wires on Q5 and particles near comb tips on Q8. For Q9, ask only whether the top and base of a pillar are distinguishable. A second reading of the same image cannot independently validate the sidewall angle.
 
-## 使用方法
+## Preview a crop
 
-在项目根目录运行。把示例路径换成一张原始 1024 × 768 灰度 PNG。坐标以原图左上角为原点，按 x、y 顺序填写。第一个候选 A 对应本地算法首选，可再加两个 `--center`。边缘不足以完整裁剪时先重新居中。
+Run these commands from the package root. Replace `detail.png` with a raw 1024 × 768 grayscale PNG. Measure x and y from the top left of the original frame. Use the local method's first choice for candidate A. You can supply up to two additional `--center` pairs. Recenter the image if any crop extends beyond a frame boundary.
 
 ```sh
 python -B -m unittest practice.test_vision_review -v
 python -B -m practice.vision_review 4 detail.png --center 512 384
 ```
 
-默认只做本地预览。仅在获准外发练习图和使用独立模型账户后，通过运行环境注入 `OPENAI_API_KEY`，将支持图像和结构化输出的模型 ID 赋给 `VISION_MODEL`，再显式启用付费调用。
+The default command previews crops locally. Sending a practice image requires permission and a separate model account. To opt into a paid call, supply `OPENAI_API_KEY` through the environment and set `VISION_MODEL` to a model ID that supports images and structured outputs.
 
 ```sh
 python -B -m practice.vision_review 4 detail.png --center 512 384 --send --model "$VISION_MODEL" --timeout 2
 ```
 
-`practice.vision_review.shadow` 可接在 `CompetitionAgent.observe` 之后，传入同一帧和同一题的结果。旁路调用可以放到独立工作线程，主流程无需等待。仅将结果用于复盘。
+To evaluate a second opinion, call `practice.vision_review.shadow` after `CompetitionAgent.observe`. Use the same frame and task as the observation. This can run in a separate thread while the main process continues. Use the result for retrospective analysis only.
 
 ```python
 from practice.vision_review import shadow
@@ -25,12 +25,12 @@ from practice.vision_review import shadow
 report = shadow(4, frame_uint16, [(512, 384)], observation=agent_output)
 ```
 
-调用启用后，程序向 OpenAI Responses API 发送固定任务提示、候选编号和重新编码的 8 位灰度裁图。Q4、Q5、Q8 每图 256 × 256，其他题 512 × 512。请求使用 `store=False`。本地文件名、原图元数据、练习答案、操作员身份、SEM 凭证和仪器状态均不进入请求。子进程仅获得独立模型密钥。
+With sending enabled, the adapter sends a fixed task prompt, candidate identifiers and re-encoded 8-bit grayscale crops to the OpenAI Responses API. Crops measure 256 × 256 pixels for Q4, Q5 and Q8 and 512 × 512 pixels for the other tasks. The request sets `store=False`. It excludes filenames, original image metadata, practice answers, operator identity, SEM credentials and instrument state. The only credential passed to the child process is the separate model key.
 
-输出只允许给定候选编号、`hold` 或 `recapture`。模型不能改动本地验收、候选数值、仪器状态或提交权限。超时或调用失败时记录状态和空选项，单次请求无重试。默认 2 秒预算含裁图与网络，超时终止请求进程，进程启动和回收可能产生少量额外开销。远端仍可能完成并计费。
+The response must select a supplied candidate identifier, `hold` or `recapture`. The model cannot change acceptance criteria, numerical candidates, instrument state or submission permissions. If the request fails or times out, the adapter records the status with no selection and makes no retry. The default two seconds cover cropping and the network request. The adapter terminates the request process at timeout. Starting and reaping it may add overhead. The remote service may still complete and bill the request.
 
-## 怎样验证收益
+## Measure the benefit
 
-固定样品、候选和裁图，先记录本地首选，再盲测模型。分开统计拦住了多少原本会错的首答、误拦多少原本正确的首答、超时率及耗时中位数和第 95 百分位。模型提出不同候选时，原判分只能说明已提交的答案是否合格，不能证明新候选正确。新候选要另行验证。只有独立验证显示净收益才值得改变主流程。
+Keep specimens, candidates and crops fixed. Record the first local choice before a blinded model review. Count both incorrect first answers that the model caught and correct ones it would have blocked. Track the timeout rate, median latency and 95th percentile. A verdict applies only to the answer actually submitted. Independently verify any alternative candidate before using it to justify a workflow change.
 
-离线模拟测试用随机 16 位数组，固定种子 9，单进程 50 次，统计本地裁图和序列化准备耗时。单候选 Q4 中位数 3.58 毫秒，第 95 百分位 4.79 毫秒，Q9 分别为 17.36 和 31.98 毫秒。此测量不含真实模型、网络、显微镜采图和提交。真实模型准确率、延迟和费用仍待测。
+A single process ran 50 offline trials on random 16-bit arrays with seed 9. Preparing and serializing one candidate took a median of 3.58 ms on Q4 and 17.36 ms on Q9. The corresponding 95th percentiles were 4.79 ms and 31.98 ms. The trial excluded model inference, network transfer, SEM acquisition and submission. Live accuracy, latency and cost remain unmeasured.

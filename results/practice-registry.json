@@ -2,7 +2,7 @@
   {
     "q": 1,
     "run": 1,
-    "method": "交互调试",
+    "method": "Interactive debugging",
     "frames": 7,
     "attempts": [
       {
@@ -27,12 +27,12 @@
     "first": false,
     "solved": true,
     "source": "SEM_Practice_01_2026-12-17.zip",
-    "note": "中途重连，累计耗时为近似值。"
+    "note": "Reconnected mid-run. The reported total time is approximate."
   },
   {
     "q": 1,
     "run": 2,
-    "method": "程序提名与交互复核",
+    "method": "Software candidates with interactive review",
     "frames": 2,
     "attempts": [
       {
@@ -50,7 +50,7 @@
   {
     "q": 1,
     "run": 3,
-    "method": "程序提名与交互复核",
+    "method": "Software candidates with interactive review",
     "frames": 3,
     "attempts": [
       {
@@ -68,7 +68,7 @@
   {
     "q": 1,
     "run": 4,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 2,
     "attempts": [
       {
@@ -86,7 +86,7 @@
   {
     "q": 1,
     "run": 5,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 2,
     "attempts": [
       {
@@ -104,7 +104,7 @@
   {
     "q": 1,
     "run": 6,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 2,
     "attempts": [
       {
@@ -122,7 +122,7 @@
   {
     "q": 1,
     "run": 7,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 2,
     "attempts": [
       {
@@ -140,29 +140,29 @@
   {
     "q": 1,
     "run": 8,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 1,
     "attempts": [],
     "first": false,
     "solved": false,
     "source": "SEM_particle_48_evidence.zip",
-    "note": "候选不唯一或缺失，未提交。"
+    "note": "No unique candidate was available. No answer was submitted."
   },
   {
     "q": 1,
     "run": 9,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 1,
     "attempts": [],
     "first": false,
     "solved": false,
     "source": "SEM_particle_48_evidence.zip",
-    "note": "候选不唯一或缺失，未提交。"
+    "note": "No unique candidate was available. No answer was submitted."
   },
   {
     "q": 1,
     "run": 10,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 3,
     "attempts": [
       {
@@ -180,7 +180,7 @@
   {
     "q": 1,
     "run": 11,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 2,
     "attempts": [
       {
@@ -198,18 +198,18 @@
   {
     "q": 1,
     "run": 12,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 1,
     "attempts": [],
     "first": false,
     "solved": false,
     "source": "SEM_particle_48_evidence.zip",
-    "note": "候选不唯一或缺失，未提交。"
+    "note": "No unique candidate was available. No answer was submitted."
   },
   {
     "q": 1,
     "run": 13,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 3,
     "attempts": [
       {
@@ -227,29 +227,29 @@
   {
     "q": 1,
     "run": 14,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 1,
     "attempts": [],
     "first": false,
     "solved": false,
     "source": "SEM_particle_48_evidence.zip",
-    "note": "候选不唯一或缺失，未提交。"
+    "note": "No unique candidate was available. No answer was submitted."
   },
   {
     "q": 1,
     "run": 15,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 1,
     "attempts": [],
     "first": false,
     "solved": false,
     "source": "SEM_particle_48_evidence.zip",
-    "note": "候选不唯一或缺失，未提交。"
+    "note": "No unique candidate was available. No answer was submitted."
   },
   {
     "q": 1,
     "run": 16,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 2,
     "attempts": [
       {
@@ -267,29 +267,29 @@
   {
     "q": 1,
     "run": 17,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 1,
     "attempts": [],
     "first": false,
     "solved": false,
     "source": "SEM_particle_48_evidence.zip",
-    "note": "候选不唯一或缺失，未提交。"
+    "note": "No unique candidate was available. No answer was submitted."
   },
   {
     "q": 1,
     "run": 18,
-    "method": "单视野自动定位",
+    "method": "Automatic localization in one field",
     "frames": 1,
     "attempts": [],
     "first": false,
     "solved": false,
     "source": "SEM_particle_48_evidence.zip",
-    "note": "候选不唯一或缺失，未提交。"
+    "note": "No unique candidate was available. No answer was submitted."
   },
   {
     "q": 1,
     "run": 19,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 3,
     "attempts": [
       {
@@ -307,7 +307,7 @@
   {
     "q": 1,
     "run": 20,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 4,
     "attempts": [
       {
@@ -325,7 +325,7 @@
   {
     "q": 1,
     "run": 21,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 4,
     "attempts": [
       {
@@ -343,7 +343,7 @@
   {
     "q": 1,
     "run": 22,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 3,
     "attempts": [
       {
@@ -361,7 +361,7 @@
   {
     "q": 1,
     "run": 23,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 4,
     "attempts": [
       {
@@ -379,7 +379,7 @@
   {
     "q": 1,
     "run": 24,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 4,
     "attempts": [
       {
@@ -397,7 +397,7 @@
   {
     "q": 1,
     "run": 25,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 4,
     "attempts": [
       {
@@ -415,7 +415,7 @@
   {
     "q": 1,
     "run": 26,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 3,
     "attempts": [
       {
@@ -433,7 +433,7 @@
   {
     "q": 1,
     "run": 27,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 3,
     "attempts": [
       {
@@ -451,7 +451,7 @@
   {
     "q": 1,
     "run": 28,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 3,
     "attempts": [
       {
@@ -469,7 +469,7 @@
   {
     "q": 1,
     "run": 29,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 3,
     "attempts": [
       {
@@ -487,7 +487,7 @@
   {
     "q": 1,
     "run": 30,
-    "method": "双视野自动定位",
+    "method": "Automatic localization in two fields",
     "frames": 4,
     "attempts": [
       {
@@ -505,7 +505,7 @@
   {
     "q": 1,
     "run": 31,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 3,
     "attempts": [
       {
@@ -523,7 +523,7 @@
   {
     "q": 1,
     "run": 32,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 4,
     "attempts": [
       {
@@ -541,7 +541,7 @@
   {
     "q": 1,
     "run": 33,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 4,
     "attempts": [
       {
@@ -559,7 +559,7 @@
   {
     "q": 1,
     "run": 34,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 4,
     "attempts": [
       {
@@ -577,7 +577,7 @@
   {
     "q": 1,
     "run": 35,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 4,
     "attempts": [
       {
@@ -595,7 +595,7 @@
   {
     "q": 1,
     "run": 36,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 4,
     "attempts": [
       {
@@ -613,7 +613,7 @@
   {
     "q": 1,
     "run": 37,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 3,
     "attempts": [
       {
@@ -631,7 +631,7 @@
   {
     "q": 1,
     "run": 38,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 3,
     "attempts": [
       {
@@ -649,7 +649,7 @@
   {
     "q": 1,
     "run": 39,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 4,
     "attempts": [
       {
@@ -667,7 +667,7 @@
   {
     "q": 1,
     "run": 40,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 4,
     "attempts": [
       {
@@ -685,7 +685,7 @@
   {
     "q": 1,
     "run": 41,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 3,
     "attempts": [
       {
@@ -703,7 +703,7 @@
   {
     "q": 1,
     "run": 42,
-    "method": "双视野定位与提交前复核",
+    "method": "Two-field localization with review before submission",
     "frames": 3,
     "attempts": [
       {
@@ -721,7 +721,7 @@
   {
     "q": 1,
     "run": 43,
-    "method": "开局单帧盲答与程序补答",
+    "method": "Blind first-frame estimate with a software retry",
     "frames": 5,
     "attempts": [
       {
@@ -745,7 +745,7 @@
   {
     "q": 1,
     "run": 44,
-    "method": "开局单帧盲答与程序补答",
+    "method": "Blind first-frame estimate with a software retry",
     "frames": 4,
     "attempts": [
       {
@@ -769,7 +769,7 @@
   {
     "q": 1,
     "run": 45,
-    "method": "开局单帧盲答与程序补答",
+    "method": "Blind first-frame estimate with a software retry",
     "frames": 4,
     "attempts": [
       {
@@ -793,7 +793,7 @@
   {
     "q": 1,
     "run": 46,
-    "method": "开局单帧盲答与程序补答",
+    "method": "Blind first-frame estimate with a software retry",
     "frames": 5,
     "attempts": [
       {
@@ -817,7 +817,7 @@
   {
     "q": 1,
     "run": 47,
-    "method": "开局单帧盲答与程序补答",
+    "method": "Blind first-frame estimate with a software retry",
     "frames": 5,
     "attempts": [
       {
@@ -841,7 +841,7 @@
   {
     "q": 1,
     "run": 48,
-    "method": "开局单帧盲答与程序补答",
+    "method": "Blind first-frame estimate with a software retry",
     "frames": 5,
     "attempts": [
       {
@@ -865,7 +865,7 @@
   {
     "q": 1,
     "run": 49,
-    "method": "视觉模型逐帧操作",
+    "method": "Frame-by-frame operation by a vision model",
     "frames": 3,
     "attempts": [
       {
@@ -883,7 +883,7 @@
   {
     "q": 1,
     "run": 50,
-    "method": "视觉模型逐帧操作",
+    "method": "Frame-by-frame operation by a vision model",
     "frames": 3,
     "attempts": [
       {
@@ -901,7 +901,7 @@
   {
     "q": 1,
     "run": 51,
-    "method": "视觉模型逐帧操作",
+    "method": "Frame-by-frame operation by a vision model",
     "frames": 3,
     "attempts": [
       {
@@ -919,7 +919,7 @@
   {
     "q": 2,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 4,
     "attempts": [
       {
@@ -937,7 +937,7 @@
   {
     "q": 2,
     "run": 2,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 4,
     "attempts": [
       {
@@ -955,7 +955,7 @@
   {
     "q": 2,
     "run": 3,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 4,
     "attempts": [
       {
@@ -973,7 +973,7 @@
   {
     "q": 2,
     "run": 4,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 4,
     "attempts": [
       {
@@ -991,7 +991,7 @@
   {
     "q": 2,
     "run": 5,
-    "method": "双探测器径向测径",
+    "method": "Radial diameter measurement with two detectors",
     "frames": 4,
     "attempts": [
       {
@@ -1009,7 +1009,7 @@
   {
     "q": 2,
     "run": 6,
-    "method": "双探测器径向测径",
+    "method": "Radial diameter measurement with two detectors",
     "frames": 4,
     "attempts": [
       {
@@ -1027,7 +1027,7 @@
   {
     "q": 2,
     "run": 7,
-    "method": "双探测器径向测径",
+    "method": "Radial diameter measurement with two detectors",
     "frames": 4,
     "attempts": [
       {
@@ -1045,7 +1045,7 @@
   {
     "q": 2,
     "run": 8,
-    "method": "双视野筛选与低剂量径向测量",
+    "method": "Two-field screening and low-dose radial measurement",
     "frames": 4,
     "attempts": [
       {
@@ -1063,7 +1063,7 @@
   {
     "q": 2,
     "run": 9,
-    "method": "双视野筛选与低剂量径向测量",
+    "method": "Two-field screening and low-dose radial measurement",
     "frames": 4,
     "attempts": [
       {
@@ -1081,7 +1081,7 @@
   {
     "q": 2,
     "run": 10,
-    "method": "双视野筛选与低剂量径向测量",
+    "method": "Two-field screening and low-dose radial measurement",
     "frames": 4,
     "attempts": [
       {
@@ -1099,7 +1099,7 @@
   {
     "q": 3,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 2,
     "attempts": [
       {
@@ -1117,7 +1117,7 @@
   {
     "q": 3,
     "run": 2,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 2,
     "attempts": [
       {
@@ -1135,7 +1135,7 @@
   {
     "q": 3,
     "run": 3,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 6,
     "attempts": [
       {
@@ -1153,7 +1153,7 @@
   {
     "q": 3,
     "run": 4,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 2,
     "attempts": [
       {
@@ -1171,7 +1171,7 @@
   {
     "q": 3,
     "run": 5,
-    "method": "焊盘候选与裂纹弧长中点",
+    "method": "Pad candidates and midpoint along the crack",
     "frames": 2,
     "attempts": [
       {
@@ -1189,7 +1189,7 @@
   {
     "q": 3,
     "run": 6,
-    "method": "焊盘候选与裂纹弧长中点",
+    "method": "Pad candidates and midpoint along the crack",
     "frames": 2,
     "attempts": [
       {
@@ -1207,7 +1207,7 @@
   {
     "q": 3,
     "run": 7,
-    "method": "焊盘候选与裂纹弧长中点",
+    "method": "Pad candidates and midpoint along the crack",
     "frames": 2,
     "attempts": [
       {
@@ -1225,7 +1225,7 @@
   {
     "q": 4,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 31,
     "attempts": [
       {
@@ -1255,7 +1255,7 @@
   {
     "q": 4,
     "run": 2,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 7,
     "attempts": [
       {
@@ -1285,7 +1285,7 @@
   {
     "q": 4,
     "run": 3,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 9,
     "attempts": [
       {
@@ -1315,7 +1315,7 @@
   {
     "q": 4,
     "run": 4,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 16,
     "attempts": [
       {
@@ -1345,7 +1345,7 @@
   {
     "q": 4,
     "run": 5,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 14,
     "attempts": [
       {
@@ -1369,7 +1369,7 @@
   {
     "q": 4,
     "run": 6,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 11,
     "attempts": [
       {
@@ -1387,7 +1387,7 @@
   {
     "q": 4,
     "run": 7,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 11,
     "attempts": [
       {
@@ -1405,7 +1405,7 @@
   {
     "q": 4,
     "run": 8,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 11,
     "attempts": [
       {
@@ -1423,7 +1423,7 @@
   {
     "q": 4,
     "run": 9,
-    "method": "三视野 M4 断口与双倍率复核",
+    "method": "Three M4 survey views and a check at two magnifications",
     "frames": 11,
     "attempts": [
       {
@@ -1441,7 +1441,7 @@
   {
     "q": 4,
     "run": 10,
-    "method": "三视野 M4 断口与双倍率复核",
+    "method": "Three M4 survey views and a check at two magnifications",
     "frames": 11,
     "attempts": [
       {
@@ -1459,7 +1459,7 @@
   {
     "q": 4,
     "run": 11,
-    "method": "三视野 M4 断口与双倍率复核",
+    "method": "Three M4 survey views and a check at two magnifications",
     "frames": 11,
     "attempts": [
       {
@@ -1477,7 +1477,7 @@
   {
     "q": 4,
     "run": 12,
-    "method": "三视野 M4 断口与双倍率复核",
+    "method": "Three M4 survey views and a check at two magnifications",
     "frames": 11,
     "attempts": [
       {
@@ -1495,7 +1495,7 @@
   {
     "q": 4,
     "run": 13,
-    "method": "三视野 M4 断口与双倍率复核",
+    "method": "Three M4 survey views and a check at two magnifications",
     "frames": 11,
     "attempts": [
       {
@@ -1513,7 +1513,7 @@
   {
     "q": 4,
     "run": 14,
-    "method": "三视野 M4 断口与双倍率复核",
+    "method": "Three M4 survey views and a check at two magnifications",
     "frames": 11,
     "attempts": [
       {
@@ -1531,7 +1531,7 @@
   {
     "q": 5,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 8,
     "attempts": [
       {
@@ -1561,7 +1561,7 @@
   {
     "q": 5,
     "run": 2,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 9,
     "attempts": [
       {
@@ -1579,7 +1579,7 @@
   {
     "q": 5,
     "run": 3,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 12,
     "attempts": [
       {
@@ -1597,7 +1597,7 @@
   {
     "q": 5,
     "run": 4,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 12,
     "attempts": [
       {
@@ -1615,7 +1615,7 @@
   {
     "q": 5,
     "run": 5,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 12,
     "attempts": [
       {
@@ -1633,7 +1633,7 @@
   {
     "q": 5,
     "run": 6,
-    "method": "M3 条带亮斑与双探测器接触检查",
+    "method": "Bright spot in the M3 strip and contact checks with two detectors",
     "frames": 12,
     "attempts": [
       {
@@ -1651,7 +1651,7 @@
   {
     "q": 5,
     "run": 7,
-    "method": "M3 条带亮斑与双探测器接触检查",
+    "method": "Bright spot in the M3 strip and contact checks with two detectors",
     "frames": 12,
     "attempts": [
       {
@@ -1669,7 +1669,7 @@
   {
     "q": 5,
     "run": 8,
-    "method": "M3 条带亮斑与双探测器接触检查",
+    "method": "Bright spot in the M3 strip and contact checks with two detectors",
     "frames": 12,
     "attempts": [
       {
@@ -1687,7 +1687,7 @@
   {
     "q": 5,
     "run": 9,
-    "method": "M3 条带亮斑与双探测器接触检查",
+    "method": "Bright spot in the M3 strip and contact checks with two detectors",
     "frames": 12,
     "attempts": [
       {
@@ -1700,12 +1700,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Followup_Evidence.zip",
-    "note": "程序拟合颗粒边缘，目检复核 M3 层和相邻导线两侧接触。"
+    "note": "Software fitted the particle edge. Visual review confirmed the M3 layer and contact with both neighboring traces."
   },
   {
     "q": 5,
     "run": 10,
-    "method": "M3 条带亮斑与双探测器接触检查",
+    "method": "Bright spot in the M3 strip and contact checks with two detectors",
     "frames": 12,
     "attempts": [
       {
@@ -1718,12 +1718,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Followup_Evidence.zip",
-    "note": "程序拟合颗粒边缘，目检复核 M3 层和相邻导线两侧接触。"
+    "note": "Software fitted the particle edge. Visual review confirmed the M3 layer and contact with both neighboring traces."
   },
   {
     "q": 5,
     "run": 11,
-    "method": "M3 条带亮斑与双探测器接触检查",
+    "method": "Bright spot in the M3 strip and contact checks with two detectors",
     "frames": 12,
     "attempts": [
       {
@@ -1736,12 +1736,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Followup_Evidence.zip",
-    "note": "程序拟合颗粒边缘，目检复核 M3 层和相邻导线两侧接触。"
+    "note": "Software fitted the particle edge. Visual review confirmed the M3 layer and contact with both neighboring traces."
   },
   {
     "q": 6,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 2,
     "attempts": [
       {
@@ -1759,7 +1759,7 @@
   {
     "q": 6,
     "run": 2,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 2,
     "attempts": [
       {
@@ -1777,7 +1777,7 @@
   {
     "q": 6,
     "run": 3,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 2,
     "attempts": [
       {
@@ -1795,7 +1795,7 @@
   {
     "q": 6,
     "run": 4,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 3,
     "attempts": [
       {
@@ -1813,7 +1813,7 @@
   {
     "q": 6,
     "run": 5,
-    "method": "刻蚀区四边与方块中心",
+    "method": "Four-edge fit and center of the etched square",
     "frames": 3,
     "attempts": [
       {
@@ -1831,7 +1831,7 @@
   {
     "q": 6,
     "run": 6,
-    "method": "刻蚀区四边与方块中心",
+    "method": "Four-edge fit and center of the etched square",
     "frames": 3,
     "attempts": [
       {
@@ -1849,7 +1849,7 @@
   {
     "q": 6,
     "run": 7,
-    "method": "刻蚀区四边与方块中心",
+    "method": "Four-edge fit and center of the etched square",
     "frames": 3,
     "attempts": [
       {
@@ -1867,7 +1867,7 @@
   {
     "q": 7,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 2,
     "attempts": [
       {
@@ -1885,7 +1885,7 @@
   {
     "q": 7,
     "run": 2,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 2,
     "attempts": [
       {
@@ -1903,7 +1903,7 @@
   {
     "q": 7,
     "run": 3,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 2,
     "attempts": [
       {
@@ -1921,7 +1921,7 @@
   {
     "q": 7,
     "run": 4,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 2,
     "attempts": [
       {
@@ -1939,7 +1939,7 @@
   {
     "q": 7,
     "run": 5,
-    "method": "薄膜四边与边长均值",
+    "method": "Four-edge fit and mean side length of the film",
     "frames": 2,
     "attempts": [
       {
@@ -1957,7 +1957,7 @@
   {
     "q": 7,
     "run": 6,
-    "method": "薄膜四边与边长均值",
+    "method": "Four-edge fit and mean side length of the film",
     "frames": 2,
     "attempts": [
       {
@@ -1975,7 +1975,7 @@
   {
     "q": 7,
     "run": 7,
-    "method": "薄膜四边与边长均值",
+    "method": "Four-edge fit and mean side length of the film",
     "frames": 2,
     "attempts": [
       {
@@ -1993,7 +1993,7 @@
   {
     "q": 8,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 9,
     "attempts": [
       {
@@ -2023,7 +2023,7 @@
   {
     "q": 8,
     "run": 2,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 13,
     "attempts": [
       {
@@ -2041,7 +2041,7 @@
   {
     "q": 8,
     "run": 3,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 14,
     "attempts": [
       {
@@ -2059,7 +2059,7 @@
   {
     "q": 8,
     "run": 4,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 14,
     "attempts": [
       {
@@ -2077,7 +2077,7 @@
   {
     "q": 8,
     "run": 5,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 14,
     "attempts": [
       {
@@ -2095,7 +2095,7 @@
   {
     "q": 8,
     "run": 6,
-    "method": "交互筛查两像素信号与双倍率复拍",
+    "method": "Interactive review of a two-pixel signal and two zoom levels",
     "frames": 14,
     "attempts": [
       {
@@ -2108,12 +2108,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Validation_Evidence.zip",
-    "note": "低倍图上只有一行两像素。程序没有找到候选，复查行残差，放大两次后确认。"
+    "note": "Only two pixels in one row stood out at low magnification. After the software missed the candidate, a review of row residuals and two zoom levels confirmed it."
   },
   {
     "q": 8,
     "run": 7,
-    "method": "交互筛查两像素信号与双倍率复拍",
+    "method": "Interactive review of a two-pixel signal and two zoom levels",
     "frames": 14,
     "attempts": [
       {
@@ -2126,12 +2126,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Validation_Evidence.zip",
-    "note": "梳齿区较窄，固定裁剪漏检。分左右区查看行残差，双倍率复核位置和间隙。"
+    "note": "A fixed crop missed the narrow comb region. Row residuals were checked separately on the left and right. Two magnifications confirmed the position and clearance."
   },
   {
     "q": 8,
     "run": 8,
-    "method": "双梳区定位与两档 ETD 复核",
+    "method": "Two comb regions and ETD checks at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2149,7 +2149,7 @@
   {
     "q": 8,
     "run": 9,
-    "method": "双梳区定位与两档 ETD 复核",
+    "method": "Two comb regions and ETD checks at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2167,7 +2167,7 @@
   {
     "q": 8,
     "run": 10,
-    "method": "双梳区定位与两档 ETD 复核",
+    "method": "Two comb regions and ETD checks at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2185,7 +2185,7 @@
   {
     "q": 8,
     "run": 11,
-    "method": "现场调整竖条筛选后双倍率复核",
+    "method": "Bar filter adjusted during the run, followed by two zoom levels",
     "frames": 14,
     "attempts": [
       {
@@ -2198,12 +2198,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Followup_Evidence.zip",
-    "note": "总览竖条高约 190 px，原筛选上限 180 px。提交前调整筛选，双倍率复核中心相差 0.006 µm。该轮属于开发样品。"
+    "note": "Survey bars were about 190 px tall, above the original 180 px limit. The filter was adjusted before the answer. Centers at two magnifications differed by 0.006 µm. This was a development sample."
   },
   {
     "q": 8,
     "run": 12,
-    "method": "程序暂停后交互复核",
+    "method": "Interactive review after a software hold",
     "frames": 14,
     "attempts": [
       {
@@ -2216,13 +2216,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "弱信号需复核候选区域。",
+    "note": "The weak signal required a closer look at the candidate region.",
     "review": "interactive recovery"
   },
   {
     "q": 8,
     "run": 13,
-    "method": "程序暂停后交互复核",
+    "method": "Interactive review after a software hold",
     "frames": 14,
     "attempts": [
       {
@@ -2235,13 +2235,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "弱信号需复核候选区域。",
+    "note": "The weak signal required a closer look at the candidate region.",
     "review": "interactive recovery"
   },
   {
     "q": 8,
     "run": 14,
-    "method": "程序独立定位与双倍率复核",
+    "method": "Automatic localization and verification at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2254,13 +2254,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "两档倍率下定位一致。",
+    "note": "The two magnifications agreed on the location.",
     "review": "automatic"
   },
   {
     "q": 8,
     "run": 15,
-    "method": "程序独立定位与双倍率复核",
+    "method": "Automatic localization and verification at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2273,13 +2273,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "两档倍率下定位一致。",
+    "note": "The two magnifications agreed on the location.",
     "review": "automatic"
   },
   {
     "q": 8,
     "run": 16,
-    "method": "程序暂停后交互复核",
+    "method": "Interactive review after a software hold",
     "frames": 14,
     "attempts": [
       {
@@ -2292,13 +2292,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "弱信号需复核候选区域。",
+    "note": "The weak signal required a closer look at the candidate region.",
     "review": "interactive recovery"
   },
   {
     "q": 8,
     "run": 17,
-    "method": "程序独立定位与双倍率复核",
+    "method": "Automatic localization and verification at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2311,13 +2311,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "两档倍率下定位一致。",
+    "note": "The two magnifications agreed on the location.",
     "review": "automatic"
   },
   {
     "q": 8,
     "run": 18,
-    "method": "程序独立定位与双倍率复核",
+    "method": "Automatic localization and verification at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2330,13 +2330,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "两档倍率下定位一致。",
+    "note": "The two magnifications agreed on the location.",
     "review": "automatic"
   },
   {
     "q": 8,
     "run": 19,
-    "method": "程序独立定位与双倍率复核",
+    "method": "Automatic localization and verification at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2349,13 +2349,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "两档倍率下定位一致。",
+    "note": "The two magnifications agreed on the location.",
     "review": "automatic"
   },
   {
     "q": 8,
     "run": 20,
-    "method": "程序独立定位与双倍率复核",
+    "method": "Automatic localization and verification at two magnifications",
     "frames": 14,
     "attempts": [
       {
@@ -2368,13 +2368,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "弱信号需复核候选区域。",
+    "note": "The weak signal required a closer look at the candidate region.",
     "review": "automatic"
   },
   {
     "q": 9,
     "run": 1,
-    "method": "初次探索与交互测量",
+    "method": "Initial exploration and interactive measurement",
     "frames": 46,
     "attempts": [
       {
@@ -2398,7 +2398,7 @@
   {
     "q": 9,
     "run": 2,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 19,
     "attempts": [
       {
@@ -2428,7 +2428,7 @@
   {
     "q": 9,
     "run": 3,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 18,
     "attempts": [
       {
@@ -2452,7 +2452,7 @@
   {
     "q": 9,
     "run": 4,
-    "method": "四题复测与交互复核",
+    "method": "Four-task repeat with interactive review",
     "frames": 15,
     "attempts": [
       {
@@ -2470,7 +2470,7 @@
   {
     "q": 9,
     "run": 5,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 18,
     "attempts": [
       {
@@ -2500,7 +2500,7 @@
   {
     "q": 9,
     "run": 6,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 15,
     "attempts": [
       {
@@ -2518,7 +2518,7 @@
   {
     "q": 9,
     "run": 7,
-    "method": "五题复测与数值测量",
+    "method": "Five-task repeat with numerical measurements",
     "frames": 15,
     "attempts": [
       {
@@ -2536,7 +2536,7 @@
   {
     "q": 9,
     "run": 8,
-    "method": "双探测器配对与交互选边",
+    "method": "Paired detectors and interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2554,7 +2554,7 @@
   {
     "q": 9,
     "run": 9,
-    "method": "双探测器配对与交互选边",
+    "method": "Paired detectors and interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2572,7 +2572,7 @@
   {
     "q": 9,
     "run": 10,
-    "method": "双探测器配对与交互选边",
+    "method": "Paired detectors and interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2590,7 +2590,7 @@
   {
     "q": 9,
     "run": 11,
-    "method": "同柱双探测器与交互选边",
+    "method": "Two detectors on the same pillar with interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2609,12 +2609,12 @@
     "first": false,
     "solved": true,
     "source": "SEM_Validation_Evidence.zip",
-    "note": "三根柱的两种探测器读数很接近，首答仍偏低。上调估计后第二答通过。"
+    "note": "The first estimate was low despite agreement between both detectors on three pillars. A higher estimate passed on the second attempt."
   },
   {
     "q": 9,
     "run": 12,
-    "method": "同柱双探测器与交互选边",
+    "method": "Two detectors on the same pillar with interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2627,12 +2627,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Validation_Evidence.zip",
-    "note": "双峰不清楚，按外沿和整段亮带宽度综合判断。"
+    "note": "The two peaks were unclear. The estimate used the outer edge and the full width of the bright band."
   },
   {
     "q": 9,
     "run": 13,
-    "method": "同柱双探测器与交互选边",
+    "method": "Two detectors on the same pillar with interactive edge selection",
     "frames": 22,
     "attempts": [
       {
@@ -2645,12 +2645,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Validation_Evidence.zip",
-    "note": "外缘有歧义，改焦后在两根柱上各复拍一对图，再判断倾角。"
+    "note": "The outer edge was ambiguous. After refocusing, two pillars were each imaged with both detectors before the angle was chosen."
   },
   {
     "q": 9,
     "run": 14,
-    "method": "同柱双探测器与交互选边",
+    "method": "Two detectors on the same pillar with interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2663,12 +2663,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Followup_Evidence.zip",
-    "note": "ETD 接触边缘证据不足。复核 InLens 三柱和径向梯度后选值。"
+    "note": "ETD gave weak evidence for the contact edge. The choice followed a review of InLens views of three pillars and the radial gradients."
   },
   {
     "q": 9,
     "run": 15,
-    "method": "同柱双探测器与交互选边",
+    "method": "Two detectors on the same pillar with interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2681,12 +2681,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Followup_Evidence.zip",
-    "note": "两通道落沿与接触边界分开评估，复核外侧边缘后选值。"
+    "note": "Intensity drops and contact boundaries were evaluated separately on both detectors. The choice followed a review of the outer edges."
   },
   {
     "q": 9,
     "run": 16,
-    "method": "同柱双探测器与交互选边",
+    "method": "Two detectors on the same pillar with interactive edge selection",
     "frames": 18,
     "attempts": [
       {
@@ -2699,12 +2699,12 @@
     "first": true,
     "solved": true,
     "source": "SEM_Followup_Evidence.zip",
-    "note": "两通道均有双峰。警惕共用同一条偏内的边，复核接触宽度后选值。"
+    "note": "Both channels showed two peaks. The same inner edge could bias both readings, so the contact width was checked before selecting a value."
   },
   {
     "q": 9,
     "run": 17,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 22,
     "attempts": [
       {
@@ -2729,13 +2729,13 @@
     "first": false,
     "solved": false,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "note": "Edge definitions disagreed. The pillar top and base needed review.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 18,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 22,
     "attempts": [
       {
@@ -2754,13 +2754,13 @@
     "first": false,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "note": "Edge definitions disagreed. The pillar top and base needed review.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 19,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 22,
     "attempts": [
       {
@@ -2785,13 +2785,13 @@
     "first": false,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "note": "Edge definitions disagreed. The pillar top and base needed review.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 20,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2804,13 +2804,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 21,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2823,13 +2823,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Stability_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 22,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 22,
     "attempts": [
       {
@@ -2842,13 +2842,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "note": "Edge definitions disagreed. The pillar top and base needed review.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 23,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 20,
     "attempts": [
       {
@@ -2861,13 +2861,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "note": "Edge definitions disagreed. The pillar top and base needed review.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 24,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2880,13 +2880,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 25,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2899,13 +2899,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 26,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2918,13 +2918,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 27,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2937,13 +2937,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 28,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2956,13 +2956,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 29,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -2981,13 +2981,13 @@
     "first": false,
     "solved": true,
     "source": "SEM_Accuracy_Evidence.zip",
-    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "note": "Edge definitions disagreed. The pillar top and base needed review.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 30,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -3000,13 +3000,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 31,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -3019,13 +3019,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 32,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -3038,13 +3038,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 33,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 22,
     "attempts": [
       {
@@ -3057,13 +3057,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "边缘定义有分歧，需复核柱顶与柱脚。",
+    "note": "Edge definitions disagreed. The pillar top and base needed review.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 34,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -3076,13 +3076,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 35,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -3095,13 +3095,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 36,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -3114,13 +3114,13 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   },
   {
     "q": 9,
     "run": 37,
-    "method": "同柱双探测器与交互选角",
+    "method": "Two detectors on the same pillar with interactive angle selection",
     "frames": 18,
     "attempts": [
       {
@@ -3133,7 +3133,7 @@
     "first": true,
     "solved": true,
     "source": "SEM_Angle_Evidence.zip",
-    "note": "对照同一根柱的两种探测器图像。",
+    "note": "The two detectors were compared on the same pillar.",
     "review": "interactive angle selection"
   }
 ]

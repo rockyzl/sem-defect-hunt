@@ -121,8 +121,8 @@ class IndexTests(unittest.TestCase):
 
 class RouterTests(unittest.TestCase):
     def test_question_guard_before_scan_or_lookup(self):
-        for question in ('Q1 大颗粒直径', '第六题和第七题', 'unknown',
-                         '不确定有没有膜，超透镜上的方块边长是多少？'):
+        for question in ('Q1 large particle diameter', 'Question 6 and Question 7', 'unknown',
+                         'I am unsure whether there is a film. What is the side length of the square on the metalens?'):
             result = route(question, None, None, index=object())
             self.assertEqual(result['action'], 'clarify')
             self.assertIsNone(result['intent']['q'])

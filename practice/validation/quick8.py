@@ -45,7 +45,7 @@ def overview_bars(a):
     if len(tall)>=2 and np.ptp(tall,axis=0).max()<=3:
         x,y,u,v=tall[0]
         return [[x+55,y],[u-55,v]]
-    raise ValueError('总览未找到两根等高且对齐的梳齿竖条，请看 f0。')
+    raise ValueError('Check f0. The survey did not identify two aligned comb bars of equal height.')
 
 
 def tiny(a):
@@ -100,59 +100,59 @@ def disk(a):
         dy, dx = nd.center_of_mass(mask)
         hits.append((418+sx.start+dx, 290+sy.start+dy, 290+sy.start, 290+sy.stop))
     if len(hits) != 1:
-        raise ValueError('放大图中心没有唯一的紧凑颗粒，请人工检查。')
+        raise ValueError('The zoomed image lacks a unique compact particle at the center. Inspect it manually.')
     x, y, top, bottom = hits[0]
     edges = find_peaks(nd.gaussian_filter1d(profile, 1.5), height=110,
                        distance=12, prominence=24)[0]
     above, below = edges[edges < y], edges[edges > y]
     if (not len(above) or not len(below) or top-above[-1] < 3 or
             below[0]-bottom < 3 or profile[round(y)] >= np.percentile(profile, 75)):
-        raise ValueError('未确认颗粒与上下梳齿均有暗隙，请看放大图。')
+        raise ValueError('Check the zoomed image for dark gaps between the particle and both adjacent fingers.')
     return np.array([x, y])
 
 
 def plan(directory, frames, *, reader=None, map_fn=map):
     n = len(frames)
     if n < 10:
-        return {'hold': '先执行统一总览和角落校准 f0–9。'}
+        return {'hold': 'Run the standard survey and corner calibration for f0–9 first.'}
     if n > 14 or [t['frame'] for t in frames] != list(range(n)):
-        return {'hold': '帧序列偏离标准流程，请核对当前图。'}
+        return {'hold': 'The frame sequence differs from the standard workflow. Verify the current view.'}
 
     def image(i):
         if reader is not None:
             return reader(i)
         name = frames[i]['image']
         if Path(name).name != name or not name.endswith('.png'):
-            raise ValueError('预期当前批次的 PNG 图。')
+            raise ValueError('Expected a PNG from the current batch.')
         with Image.open(directory / name) as f:
             a = np.array(f)
         if a.shape != (768, 1024):
-            raise ValueError('预期 1024 × 768 原图。')
+            raise ValueError('Expected an original 1024 × 768 frame.')
         return a
 
     if n < 12:
         if frames[0]['mag'] != 100 or any(t['mag'] != 6100 for t in frames[5:10]):
-            return {'hold': '校准放大倍数与标准流程不一致。'}
+            return {'hold': 'Calibration magnification differs from the standard sequence.'}
         targets = overview_bars(image(0))
         stig = estimate_stig([image(i) for i in range(5, 10)])
         stig.pop('rescaled')
         if n == 11:
             if frames[10]['mag'] != 562 or frames[10]['cmd'].get('pixel') != targets[0]:
-                return {'hold': '请确认已扫的是哪一片梳齿。'}
+                return {'hold': 'Confirm which section of the comb has been scanned.'}
         scans = [dict(focus_mm=frames[9]['focus'], frame=0, pixel=pos, mag=562,
                       spot=4, detector='bse', contrast=50, brightness=0, dwell_us=3,
                       hv=5700, **stig) for pos in targets[n-10:]]
-        return dict(scans=scans, reason='由总览两竖条向内移 55 px，分别覆盖左右交错梳齿。')
+        return dict(scans=scans, reason='Move 55 px inward from each vertical bar in the survey to cover both sets of interleaved fingers.')
 
     if any(t['mag'] != 562 or t['det'] != 'bse' for t in frames[10:12]):
-        return {'hold': '请核对两幅 562× BSE 梳齿图。'}
+        return {'hold': 'Check the two 562× BSE comb views.'}
     if n == 12:
         hits = []
         def rank_view(i):
             return rank(image(i), 'comb', bounds_px=(245, 0, 780, 768), n=2)
         for i, report in enumerate(map_fn(rank_view, (10, 11)), 10):
             if report['gaps'] < 2:
-                return {'hold': f'f{i} 没有解析出梳齿间隙。'}
+                return {'hold': f'Frame f{i} did not resolve a gap between fingers.'}
             hits.extend((c['robust_z'], i, c['image_xy']) for c in report['candidates'])
         hits.sort(reverse=True)
         if not hits or hits[0][0]<6:
@@ -164,31 +164,31 @@ def plan(directory, frames, *, reader=None, map_fn=map):
                 scan=dict(detector='etd',spot=1,dwell_us=2,brightness=-6,contrast=34,
                           frame=idx,pixel=xy,mag=8900,hv=2000)
                 return dict(scans=[scan,dict(mag=12500)],
-                            reason='检查仅一行的微小信号，两档高倍复核后再决定。')
+                            reason='Check the faint signal in a single row at two high magnifications before deciding.')
         if not hits or hits[0][0] < 6 or (len(hits)>1 and hits[1][0] >= min(6., .8*hits[0][0])):
-            return {'hold': f'梳齿间隙缺少唯一强候选，请看 f10、f11。候选 {hits[:3]}'}
+            return {'hold': f'No unique strong candidate in the gaps. Inspect f10 and f11. Candidates {hits[:3]}'}
         score, i, pos = hits[0]
         optics = {k: frames[11]['cmd'][k] for k in ('stigX', 'stigY')}
         scan = dict(focus_mm=frames[11]['focus'], detector='etd', spot=1,
                     dwell_us=2, brightness=-6, contrast=34, frame=i, pixel=pos,
                     mag=5650, hv=2000, **optics)
         return dict(scans=[scan, {'mag': 6950}],
-                    reason=f'f{i} 间隙内唯一强候选 {pos}，z={score}。两档 ETD 核对隔离和中心。')
+                    reason=f'The only strong candidate in a gap in f{i} is {pos}, z={score}. Check isolation and center with ETD at two magnifications.')
 
     mags=(8900,12500) if frames[12]['mag']==8900 else (5650,6950)
     if any(t['mag'] != m or t['det'] != 'etd' for t, m in zip(frames[12:], mags)):
-        return {'hold': '放大图设置有变化，请人工复核。'}
+        return {'hold': 'The zoom settings have changed. Inspect the image manually.'}
     if n == 13:
-        return dict(scans=[{'mag':mags[1]}],reason='同一位置提高倍率核对中心。')
+        return dict(scans=[{'mag':mags[1]}],reason='Increase magnification at the same position to check the center.')
 
     centers = list(map_fn(lambda i: disk(image(i)), (12, 13)))
     stage = [np.array(t['xy']) + (np.array([512, 384])-p)*t['pitch']
              for t, p in zip(frames[12:], centers)]
     delta = np.linalg.norm(stage[1]-stage[0])
     if delta > .08:
-        return {'hold': f'两档颗粒中心相差 {delta:.3f} µm，请人工核对。'}
+        return {'hold': f'The two center estimates differ by {delta:.3f} µm. Inspect them manually.'}
     return dict(pixel=np.rint(centers[1]).astype(int).tolist(),
-                reason=f'两档均见与梳齿分离的颗粒，中心相差 {delta:.3f} µm。取 f13 颗粒质心。')
+                reason=f'Both magnifications show a particle separate from the fingers. Centers differ by {delta:.3f} µm. Use the centroid in f13.')
 
 
 def main():

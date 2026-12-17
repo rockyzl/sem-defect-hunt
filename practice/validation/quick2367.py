@@ -84,58 +84,58 @@ def scans(reason, *items):
 
 def particle(frames):
     if len(frames)==1:
-        return scans('补齐第二个总览',dict(y=200))
+        return scans('Acquire the second survey view.',dict(y=200))
     if len(frames)==2:
         spots = []
         for frame in frames:
             spots.extend(wide_particle.isolated(pixels(frame),frame[1]))
         x,y = wide_particle.choose(spots)[0]['stage_um']
-        return scans('双视野去重选取孤立颗粒，同台拍摄两通道',
+        return scans('Merge duplicate detections across two fields and select an isolated particle. Use both detectors at the same stage position.',
                      dict(x=x,y=y,mag=5000,spot=3,dwell_us=9),
                      dict(detector='etd',spot=3,mag=5300,dwell_us=4,contrast=35))
     bse = [f for f in frames[2:] if det(f)=='bse' and mag(f)>100
            and f[1]['readouts']['charging'] is False]
     if not bse:
-        return dict(hold='缺少未充电的 BSE 细节图')
+        return dict(hold='A charge-free BSE detail image is missing.')
     b = bse[-1]
     e = frames[-1]
     if det(e)=='bse':
-        return scans('同台补拍低剂量 ETD',dict(detector='etd',spot=3,mag=5300,
+        return scans('Acquire a low-dose ETD view at the same stage position.',dict(detector='etd',spot=3,mag=5300,
                                                dwell_us=4,contrast=35))
     if det(e)!='etd' or math.dist(stage(b),stage(e))>.001:
-        return dict(hold='双通道台位不一致')
+        return dict(hold='The two detector views have different stage coordinates.')
     if e[1]['readouts']['charging']:
         if len(frames)==4:
-            return scans('充电图已弃用，待警告解除后同台降低剂量复拍一次',
+            return scans('Discard the charged frame. After the warning clears, retry once at the same position with a lower dose.',
                          dict(detector='etd',spot=3,mag=5300,dwell_us=2,contrast=35))
-        return dict(hold='复拍仍有充电警告')
+        return dict(hold='The charging warning persisted after recapture.')
     a, et = pixels(b), pixels(e)
     check=particle_size.radial_check(a,pitch(b),et,pitch(e))
     if check['review']:
-        return dict(hold='双通道径向边缘不一致')
+        return dict(hold='The radial edges disagree across detectors.')
     try:
         disk=particle_size.measure(et,pitch(e))
     except ValueError:
         disk=None
     if disk and not disk['review'] and abs(disk['diameter_um']/check['bse_um']-1)>.08:
-        return dict(hold='ETD 独立拟合与 BSE 偏差过大')
-    return dict(value=check['mean_um'],reason='未充电 BSE 圆盘与同台 ETD 径向外沿取均值')
+        return dict(hold='The independent ETD fit deviates too far from the BSE fit.')
+    return dict(value=check['mean_um'],reason='Average the charge-free BSE disk diameter and the radial ETD diameter at the same position.')
 
 
 def pad(frames):
     current=frames[-1]
     if det(current)!='bse':
-        return dict(hold='焊盘定位需要 BSE')
+        return dict(hold='Pad localization requires BSE.')
     if mag(current)>440:
         hits=pad_crack.candidates(pixels(current),pitch(current))
         if len(hits)==1:
             h=hits[0]
             if (h['span_px']>=20 and h['contrast_z']>=4 and
                     all(4<u<1020 and 4<v<764 for u,v in h['tips_xy'])):
-                return dict(pixel=h['image_xy'],reason='高倍图仅一条完整裂纹，取中心线弧长中点')
+                return dict(pixel=h['image_xy'],reason='Only one complete crack is visible at high magnification. Use the midpoint along its centerline.')
         if mag(current)>1500:
-            return scans('缺少完整裂纹，放宽视野复核端点',dict(mag=1300))
-        return dict(hold='高倍未能确认唯一完整裂纹')
+            return scans('Widen the view to check the endpoints of the incomplete crack.',dict(mag=1300))
+        return dict(hold='The high-magnification image does not identify a unique complete crack.')
 
     # The two pad columns are in the standard centered, unrotated MEMS survey.
     groups=((92,222),(92,384),(92,545),(930,340))
@@ -151,15 +151,15 @@ def pad(frames):
                 picks.append((i,h))
         picks.sort(key=lambda k:-k[1]['rank_score'])
     if not picks and len(frames)<=len(groups):
-        return scans('总览未确定唯一裂纹，分区检查焊盘内部',
+        return scans('The survey does not isolate one crack. Inspect the pad interiors in sections.',
                      *(dict(frame=0,pixel=list(point),mag=440,spot=4,dwell_us=5,
                             contrast=30,brightness=-11) for point in groups[len(frames)-1:]))
     if not picks or (len(picks)>1 and picks[0][1]['rank_score']<1.4*picks[1][1]['rank_score']):
-        return dict(hold='焊盘分区无唯一候选')
+        return dict(hold='The pad sections do not yield a unique candidate.')
     i,h=picks[0]
     # Keep about 550 pixels along the crack so the ends stay in view.
     zoom=max(1000,min(2100,round(550*mag(frames[i])/h['span_px'])))
-    return scans('将候选裂纹移到中心，确认两端',dict(frame=i,pixel=h['image_xy'],
+    return scans('Center the candidate crack and confirm both ends.',dict(frame=i,pixel=h['image_xy'],
                  mag=zoom,spot=4,dwell_us=8,contrast=28,brightness=-10))
 
 
@@ -167,22 +167,22 @@ def square(q,frames):
     wide=frames[0]
     s=lens_square.survey(pixels(wide),wide[1],q)
     if s['status']!='zoom':
-        return dict(hold='透镜内没有唯一方块，需复查总览')
+        return dict(hold='Review the survey to identify a unique square inside the lens.')
     if len(frames)==1:
         z=s['zoom']
-        return scans('仅放大圆形透镜内的方块',dict(frame=0,pixel=s['image_xy'],
+        return scans('Zoom in on the square inside the circular lens.',dict(frame=0,pixel=s['image_xy'],
                      mag=z['mag'],spot=z['spot'],detector='bse',hv=z['hv']))
     f=frames[-1]
     result=lens_square.measure(pixels(f),f[1],s)
     if result['status']=='review':
         if q==6:
-            return dict(pixel=result['image_xy'],reason='四边稳定，取裸基底方块中心')
-        return dict(value=result['side_um'],reason='膜面方块四边稳定，取横纵边长均值')
+            return dict(pixel=result['image_xy'],reason='All four edges are stable. Use the center of the bare substrate square.')
+        return dict(value=result['side_um'],reason='All four film edges are stable. Average the horizontal and vertical side lengths.')
     if len(frames)==2:
         if q==6:
-            return scans('分段选边不稳，复拍方块四边',dict(mag=900,dwell_us=6,spot=6,hv=12000))
-        return scans('扩大视野复核薄膜边缘',dict(mag=round(mag(f)*.8),dwell_us=6,spot=5))
-    return dict(hold='复拍后仍未通过四边一致性检查')
+            return scans('Edge selection varies across segments. Rescan the four sides of the square.',dict(mag=900,dwell_us=6,spot=6,hv=12000))
+        return scans('Widen the view to verify the film edge.',dict(mag=round(mag(f)*.8),dwell_us=6,spot=5))
+    return dict(hold='The four edges remain inconsistent after rescanning.')
 
 
 def propose(q,frames):
@@ -191,16 +191,16 @@ def propose(q,frames):
     if not frames:
         initial=dict(reference=True,mag=100,x=0,y=-200 if q==2 else 0)
         if q==2:
-            return scans('双视野 BSE 总览',initial,dict(y=200))
-        return scans('居中 BSE 总览',initial)
+            return scans('Acquire two BSE survey fields.',initial,dict(y=200))
+        return scans('Acquire a centered BSE survey.',initial)
     if len(frames)>8:
-        return dict(hold='采图次数超过离线方案范围')
+        return dict(hold='The frame count exceeds the offline plan.')
     if mag(frames[0])!=100 or det(frames[0])!='bse':
-        return dict(hold='缺少标准 100× 总览')
+        return dict(hold='The standard 100× survey is missing.')
     if q==2:
         return particle(frames)
     if frames[-1][1]['readouts']['charging']:
-        return dict(hold='当前帧存在充电警告')
+        return dict(hold='The current frame has a charging warning.')
     return pad(frames) if q==3 else square(q,frames)
 
 

@@ -1,4 +1,4 @@
-"""Rebuild the standalone Chinese practice register from the sanitized JSON.
+"""Rebuild the standalone English practice register from the sanitized JSON.
 Run python -B showcase/registry.py from sem-defect-hunt. No network or private ZIPs.
 """
 from html import escape
@@ -9,17 +9,17 @@ from statistics import median
 HERE = Path(__file__).resolve().parent
 INPUT = HERE.parent / "results" / "practice-registry.json"
 OUTPUT = HERE.parents[1] / "SEM_Practice_Registry_v5.html"
-TITLES = ("", "大颗粒定位", "大颗粒直径", "金电极裂纹", "M4 断路", "M3 短路",
-          "缺失纳米柱", "未刻蚀薄膜", "电极间隙小颗粒", "纳米柱侧壁倾角")
+TITLES = ("", "Particle center", "Particle diameter", "Pad crack", "M4 break", "M3 short",
+          "Missing pillars", "Unetched film", "Comb gap particle", "Pillar taper")
 BASE = (0, 51, 7, 4, 8, 5, 4, 4, 5, 10)
 FOCUS = {4, 5, 8, 9}
 BATCHES = {"SEM_Validation_Evidence.zip": "validation", "SEM_Followup_Evidence.zip": "followup",
            "SEM_Stability_Evidence.zip": "stability", "SEM_Accuracy_Evidence.zip": "accuracy",
            "SEM_Angle_Evidence.zip": "angle"}
-FEEDBACK = {"correct": "通过", "not at the target": "位置偏离目标",
-            "target not sharp": "目标不清晰", "target too small in the image": "目标太小",
-            "value out of tolerance": "数值超出容差"}
-STATUS = {"ok": "首答通过", "retry": "补答通过", "miss": "已答未过", "skip": "未提交"}
+FEEDBACK = {"correct": "Accepted", "not at the target": "Off target",
+            "target not sharp": "Out of focus", "target too small in the image": "Target too small",
+            "value out of tolerance": "Outside tolerance"}
+STATUS = {"ok": "First try", "retry": "After retry", "miss": "Missed", "skip": "No answer"}
 QUESTIONS = range(1, 10)
 
 
@@ -47,14 +47,14 @@ def ratio(rows):
 def batch_cell(rows, name):
     samples = cohort(rows, name)
     times = first_times(samples)
-    label = f"{median(times):.1f} 秒" if times else "—"
+    label = f"{median(times):.1f} s" if times else "—"
     return f'<td class="plan">{ratio(samples)}<small>{label}</small></td>'
 
 
 def batch_text(rows):
     if not rows:
-        return "暂无记录"
-    return f'首答 {ratio(rows)}，最终通过 {sum(r["solved"] for r in rows)}/{len(rows)}'
+        return "No records"
+    return f'First try {ratio(rows)}, solved {sum(r["solved"] for r in rows)}/{len(rows)}'
 
 
 def review_text(rows):
@@ -66,36 +66,36 @@ def review_text(rows):
         if not sample:
             continue
         modes = []
-        for review, label in (("automatic", "程序独立判断"),
-                              ("interactive angle selection", "交互选角"),
-                              ("interactive recovery", "交互复核")):
+        for review, label in (("automatic", "automatic"),
+                              ("interactive angle selection", "interactive angle selection"),
+                              ("interactive recovery", "interactive review")):
             subset = [r for r in sample if r.get("review") == review]
             if subset:
                 modes.append(f"{label} {ratio(subset)}")
-        extra = f'（{"，".join(modes)}）' if modes else ""
-        breakdown.append(f"Q{q} 首答 {ratio(sample)}{extra}。")
-    return "".join(breakdown)
+        extra = f' ({", ".join(modes)})' if modes else ""
+        breakdown.append(f"Q{q} first try {ratio(sample)}{extra}.")
+    return " ".join(breakdown)
 
 
 def stability_text(rows):
-    return ("稳定性批　" + review_text(rows) + " 每题仅 5 个样品，错 1 个就会改变 20 个百分点。"
-            "5 次都通过也不能证明下一次必过。") if rows else ""
+    return ("Stability. " + review_text(rows) + " With only five specimens per task, a single miss changes the rate by 20 percentage points."
+            " Five passes cannot guarantee the next result.") if rows else ""
 
 
 def accuracy_text(rows):
     if not rows:
         return ""
-    return ("准确率批　" + review_text(rows) +
-            " 两道题样品数不同，优先逐题比较首答。交卷前补拍仍算同一次作答。")
+    return ("Accuracy. " + review_text(rows) +
+            " The tasks have different sample counts. Compare first attempts by task. Extra scans before the first answer still count as one attempt.")
 
 
 def angle_text(rows, previous):
     if not rows:
         return ""
     prior = [r for r in previous if r["q"] == 9]
-    before = f"准确率批 Q9 首答 {ratio(prior)}，" if prior else ""
-    return (f"倾角批　{before}本批 Q9 首答 {ratio(rows)}。"
-            f"本批 {len(rows)} 轮均经过交互选角，样品与上批不同。")
+    before = f"Accuracy batch Q9 first try {ratio(prior)}, " if prior else ""
+    return (f"{before}angle batch Q9 first try {ratio(rows)}. "
+            f"All {len(rows)} runs used interactive angle selection on different specimens from the previous batch.")
 
 
 def rate(rows, key):
@@ -108,9 +108,9 @@ def recent(rows):
     blocks = []
     for r in rows[-3:]:
         k = state(r)
-        title = f'第 {r["run"]} 轮 · {STATUS[k]}'
+        title = f'Run {r["run"]} · {STATUS[k]}'
         blocks.append(f'<i class="{k}" title="{title}" aria-label="{title}">'
-                      + {"ok": "首", "retry": "补", "miss": "错", "skip": "–"}[k] + '</i>')
+                      + {"ok": "1", "retry": "R", "miss": "×", "skip": "–"}[k] + '</i>')
     return '<td><div class="recent">' + ''.join(blocks) + '</div></td>'
 
 
@@ -126,7 +126,7 @@ def summary(groups):
 
 
 def seconds(s):
-    return "未计时" if s is None else f"{s:.2f} 秒"
+    return "Untimed" if s is None else f"{s:.2f} s"
 
 
 def detail(row):
@@ -136,18 +136,18 @@ def detail(row):
     entries = []
     for i, a in enumerate(row["attempts"], 1):
         feedback = FEEDBACK[a["feedback"]]
-        frame = "帧号未知" if a["frame"] is None else f'帧 {a["frame"]}'
+        frame = "No frame ID" if a["frame"] is None else f'Frame {a["frame"]}'
         label = "passed" if a["ok"] else "failed"
-        entries.append(f'<li class="{label}" title="{escape(a["feedback"])}"><span>{i} 答</span>'
+        entries.append(f'<li class="{label}" title="{escape(a["feedback"])}"><span>Try {i}</span>'
                        f'<strong>{feedback}</strong><span>{frame}</span>'
                        f'<time>{seconds(a["s"])}</time></li>')
     if not entries:
-        entries.append('<li class="empty">本轮没有提交记录</li>')
+        entries.append('<li class="empty">No answer recorded for this run</li>')
     note = f'<p>{escape(row["note"])}</p>' if row.get("note") else ""
     return (f'<article data-q="{q}" data-state="{status}" data-batch="{batch}">'
-            f'<div class="run"><strong>Q{q} <span>· 第 {n} 轮</span></strong>'
+            f'<div class="run"><strong>Q{q} <span>· Run {n}</span></strong>'
             f'<small>{TITLES[q]}</small></div><div class="method">{escape(row["method"])}'
-            f'<small>{row["frames"]} 帧 · {len(row["attempts"])} 次提交</small></div>'
+            f'<small>Frames {row["frames"]} · Answers {len(row["attempts"])}</small></div>'
             f'<b class="badge {status}">{STATUS[status]}</b><div class="verdicts">'
             f'<ol>{"".join(entries)}</ol>{note}</div></article>')
 
@@ -180,13 +180,13 @@ def render(rows):
     matched = [r for r in validation if r["q"] in FOCUS]
     fast = sum(r["first"] and r["attempts"][0]["s"] is not None and r["attempts"][0]["s"] <= 3
                for r in followup)
-    comparison = (f"同四题在验证批首答 {ratio(matched)}，复测批首答 {ratio(followup)}。"
-                  f"复测批 3 秒内首答通过 {fast}/{len(followup)} 轮。"
-                  if followup else "复测批尚无数据。")
-    headers = ["题号", "题目", "轮次", "方法", "帧数", "提交次数", "结果", "首答通过", "最终通过"]
+    comparison = (f"On the same four tasks, first attempts passed on {ratio(matched)} validation runs and {ratio(followup)} repeat runs. "
+                  f"Of the repeat runs, {fast}/{len(followup)} passed on the first try within 3 seconds."
+                  if followup else "No repeat runs yet.")
+    headers = ["Task ID", "Task", "Run", "Method", "Frames", "Answers", "Result", "First try", "Solved"]
     for i in range(1, 4):
-        headers.extend(f"第{i}答{x}" for x in ("反馈", "原文", "累计秒数", "帧号"))
-    headers.extend(["备注", "来源"])
+        headers.extend(f"Attempt {i} {x}" for x in ("feedback", "raw verdict", "elapsed seconds", "frame"))
+    headers.extend(["Notes", "Source"])
     payload = json.dumps([headers] + [csv_row(r) for r in data], ensure_ascii=False,
                          separators=(",", ":"), allow_nan=False).replace("<", r"\u003c")
     values = dict(
