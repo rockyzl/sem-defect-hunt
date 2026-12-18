@@ -1,0 +1,14 @@
+{
+  "profile-0.npz": "09b94d205f0bdaed05a5fa198c5b783181a3977172769aae00282299821e8cab",
+  "profile-1.npz": "e4da63e45518eded5c92cd89dc6c7ce3d27113d1996f5ce8f3034276f72713e3",
+  "profile-2.npz": "f5134ad19478140f750eab0ee084cc855b932357e2da5ee4d2f14e82c1d096d9",
+  "profile-3.npz": "fcca3339a42341dc582731fb1a16beb5a09f3a71ccd398db960eac88ecbf7e70",
+  "reference/calibration.npz": "73381bfcbe4822090d848e7847789b24f806f0e79637440e9d54200298e3ae99",
+  "reference/cone_bank.npz": "bd11cb179904b65b501401cccca9efdbf353b06fa23b5979b5bb5f1a7f132d81",
+  "reference/cone_server_templates.npz": "6e3a80f6f5af93de6559fc4d12bc2025103c22e488384402f39d04c8f9dd0c6c",
+  "reference/cone_server_templates_1p.npz": "cc2299d661fb2a088b3524762c8cae76abb792ef7753f77f1f546ff056acd2cd",
+  "sciencesloop-angles.npz": "6ca0d1a8b3753df10039be3b7d781b383557b16037ee15257a6d3f27f4c98e34",
+  "sciencesloop-edges.npz": "39e666a9d0dc6309bfd93f0869f45a60ad5390144895ddd5d1eb8195bb4d683f",
+  "sciencesloop-extended.npz": "d648ae0a25b5ee23cff2bf37e94da22b99d64d406a5f7dd7ce83509b69ac4047",
+  "sciencesloop-speed.npz": "c3a8122c5e71e19111bae4c8c687543231ddaea2f217fd02a1b58749575c0b76"
+}
